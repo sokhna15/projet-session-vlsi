@@ -1,0 +1,10 @@
+artifact_id,artifact,architecture_or_scope,path,version,git_commit,date,author,tool_version,status
+M-01,Generateur du jeu commun,Toutes (A0-A3),02_MATLAB_VALIDATION/generate_project_data.m,v1,A COMPLETER apres push,2026-12-11,BLANDINE YOUBI Djomo,MATLAB R2021a/b,FIGE (ne pas regenerer)
+M-02,Analyse Chapitre 11,A3 (precision finie),02_MATLAB_VALIDATION/chapter11_analysis.m,v2 (correction DEF-002),A COMPLETER apres push,2026-12-11,BLANDINE YOUBI Djomo,MATLAB R2021a/b,VALIDE (DEF-003 ouvert)
+M-03,CSV Chapitre 11 (6 fichiers),A3 (precision finie),01_CSV/chapter11_*.csv,v2,A COMPLETER apres push,2026-12-11,BLANDINE YOUBI Djomo,chapter11_analysis.m v2,VALIDE
+M-04,Classeur NRE et CSV economiques,A1 baseline vs A3_FINAL,07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx,R2 provisoire,A COMPLETER apres push,2026-12-13,BLANDINE YOUBI Djomo,Excel,PROVISOIRE (cellules jaunes a confirmer)
+M-05,Modele A0,A0,00_MODELS/A0_FIR.slx,A COMPLETER,A COMPLETER,A COMPLETER,FALO,Vitis Model Composer 2022.2,A COMPLETER
+M-06,Modele A1,A1,00_MODELS/A1_LMS.slx,A COMPLETER,A COMPLETER,A COMPLETER,FALO,Vitis Model Composer 2022.2,A COMPLETER
+M-07,Modele A2,A2,00_MODELS/A2_RLA_D1_5_D2_3.slx,A COMPLETER,A COMPLETER,A COMPLETER,RAISSA,Vitis Model Composer 2022.2,A COMPLETER
+M-08,Modele A3,A3,00_MODELS/A3_RLA_Retimed.slx,A COMPLETER,A COMPLETER,A COMPLETER,RAISSA,Vitis Model Composer 2022.2,A COMPLETER
+M-09,Modeles ou configurations P0/P1/P2,A3 (precision finie),00_MODELS/ ou 02_MATLAB_VALIDATION/chapter11_config.m,A COMPLETER,A COMPLETER,A COMPLETER,RAISSA,Vitis Model Composer 2022.2,A COMPLETER

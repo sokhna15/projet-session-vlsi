@@ -1,0 +1,16 @@
+result_id,result,value,unit,report_location,source_file,produced_by,raw_or_derived,author,verified_by,status
+R-01,Reduction d'erreur HP (reference haute precision A3),16.01,dB,Section 9 - Tableau 9.x,01_CSV/chapter11_precision.csv (ligne HP),02_MATLAB_VALIDATION/chapter11_analysis.m (MATLAB),DERIVE,BLANDINE YOUBI Djomo,A COMPLETER,MESURE
+R-02,SNR_q P0 (16 bits ROUND SAT),63.80,dB,Section 9 - Tableau 9.x,01_CSV/chapter11_precision.csv,02_MATLAB_VALIDATION/chapter11_analysis.m (MATLAB),DERIVE,BLANDINE YOUBI Djomo,A COMPLETER,MESURE
+R-03,SNR_q P1_TRUNC (14 bits),48.27,dB,Section 9 - Tableau 9.x,01_CSV/chapter11_precision.csv,02_MATLAB_VALIDATION/chapter11_analysis.m (MATLAB),DERIVE,BLANDINE YOUBI Djomo,A COMPLETER,MESURE
+R-04,SNR_q P1_ROUND (14 bits),51.87,dB,Section 9 - Tableau 9.x,01_CSV/chapter11_precision.csv,02_MATLAB_VALIDATION/chapter11_analysis.m (MATLAB),DERIVE,BLANDINE YOUBI Djomo,A COMPLETER,MESURE
+R-05,SNR_q P2 (12 bits ROUND SAT),40.41,dB,Section 9 - Tableau 9.x,01_CSV/chapter11_precision.csv,02_MATLAB_VALIDATION/chapter11_analysis.m (MATLAB),DERIVE,BLANDINE YOUBI Djomo,A COMPLETER,MESURE
+R-06,SNR_q configuration uniforme Fix16_14 (reference sans analyse),51.87,dB,Section 9 - Tableau 9.x,01_CSV/chapter11_precision.csv,02_MATLAB_VALIDATION/chapter11_analysis.m (MATLAB),DERIVE,BLANDINE YOUBI Djomo,A COMPLETER,MESURE
+R-07,G_e P2 (degradation de convergence vs HP 16.01 dB),15.38,dB,Section 9 - Tableau 9.x,01_CSV/chapter11_precision.csv,02_MATLAB_VALIDATION/chapter11_analysis.m (MATLAB),DERIVE,BLANDINE YOUBI Djomo,A COMPLETER,MESURE
+R-08,N_overflow P0/P1/P2 (SAT et WRAP),0,evenements,Section 9 - Tableau 9.x,01_CSV/chapter11_precision.csv,02_MATLAB_VALIDATION/chapter11_analysis.m (MATLAB),DERIVE,BLANDINE YOUBI Djomo,A COMPLETER,MESURE
+R-09,Bits entiers par groupe (x d acc y = 2 ; p e w = 1 ; mue g dw = 0),voir CSV,bits,Section 9 - Tableau 9.x,01_CSV/chapter11_wordlength_decision.csv,02_MATLAB_VALIDATION/chapter11_analysis.m (MATLAB),DERIVE,BLANDINE YOUBI Djomo,A COMPLETER,MESURE
+R-10,Ressources et timing P0/P1_TRUNC/P1_ROUND/P2,A COMPLETER,LUT/FF/DSP/ns/MHz,Section 9 - Tableau 9.y,03_TIMING_RESOURCES/Chapter11_P*_utilization.rpt ; Chapter11_P*_timing_summary.rpt,Vivado 2022.2,BRUT,RAISSA,BLANDINE YOUBI Djomo,EN ATTENTE
+R-11,C_NRE R1 / R2,16720 / 19220,$,Section 15 - Tableau 15.x,07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx (NRE_R1 / NRE_R2),Excel (formules),DERIVE (hypotheses),BLANDINE YOUBI Djomo,A COMPLETER,ESTIME
+R-12,C_opt (surcout NRE de l'optimisation),6260,$,Section 15 - Tableau 15.x,07_ECONOMICS_RESEARCH/economic_analysis.csv,Excel (formules),DERIVE (hypotheses),BLANDINE YOUBI Djomo,A COMPLETER,ESTIME
+R-13,Volume de rentabilite V_BE (sensibilite 0.75-1.25 C_opt),179 (134-224),unites,Section 15 - Tableau 15.y,07_ECONOMICS_RESEARCH/economic_analysis.csv,Excel (formules),DERIVE (hypotheses),BLANDINE YOUBI Djomo,A COMPLETER,ESTIME - conditionnel au passage M->S
+R-14,Metriques A0/A1 (Emax MSE latence timing ressources),A COMPLETER,divers,Sections 3-4,01_CSV/A0_* ; A1_* ; 03_TIMING_RESOURCES/A0_* A1_*,MATLAB / Model Composer / Vivado,DERIVE / BRUT,FALO,A COMPLETER,EN ATTENTE
+R-15,Metriques A2/A3 (validation equivalence timing gains),A COMPLETER,divers,Sections 5-6,01_CSV/A2_* ; A3_* ; 03_TIMING_RESOURCES/A2_* A3_*,MATLAB / Model Composer / Vivado,DERIVE / BRUT,RAISSA,A COMPLETER,EN ATTENTE

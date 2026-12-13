@@ -1,0 +1,8 @@
+change_id,date,wbs_id,hours_R1,hours_R2,delta_hours,reason,evidence,author,status
+CHG-01,2026-12-13,W1.2,6,10,4,"+4 h : aucun jeu officiel fourni ; générateur créé et d corrigé (DEF-001, generate_project_data.m)",06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv (DEF-001); 02_MATLAB_VALIDATION/generate_project_data.m,BLANDINE YOUBI Djomo,VALIDÉ
+CHG-02,2026-12-13,W2.5,8,12,4,+4 h : le Lab B3 montre que la fermeture de timing demande plusieurs itérations – À CONFIRMER avec le timing A3_FINAL,"Lab B3 timing_summary_impl.rpt (WNS −11,364 ns) ; 03_TIMING_RESOURCES/A3_timing_summary.rpt (à venir)",BLANDINE YOUBI Djomo,À CONFIRMER
+CHG-03,2026-12-13,W4.3,0,6,6,Nouvelle activité : risque identifié en S13 – À CONFIRMER,06_PROFESSIONAL_BCAPG/engineering_limitations.csv (L-05),BLANDINE YOUBI Djomo,À CONFIRMER
+CHG-04,2026-12-13,W5.1,10,12,2,+2 h : limitations et registre des défauts ajoutés (S13/S14),PROVENANCE.md ; 06_PROFESSIONAL_BCAPG/engineering_limitations.csv,BLANDINE YOUBI Djomo,VALIDÉ
+CHG-05,2026-12-13,O4,8,12,4,"+4 h : correction DEF-002, étude WRAP/SAT et configuration uniforme ajoutées",06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv (DEF-002) ; 01_CSV/chapter11_precision.csv,BLANDINE YOUBI Djomo,VALIDÉ
+CHG-06,2026-12-13,O5,8,10,2,+2 h : 4 synthèses Chapitre 11 au lieu de 3 (P1 TRUNC et ROUND) – À CONFIRMER,01_CSV/chapter11_signal_formats.csv (4 configurations synthétisées),BLANDINE YOUBI Djomo,À CONFIRMER
+CHG-07,2026-12-13,O7,0,3,3,Nouvelle activité : incertitude d'intégration détectée (DEF-003),06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv (DEF-003),BLANDINE YOUBI Djomo,VALIDÉ

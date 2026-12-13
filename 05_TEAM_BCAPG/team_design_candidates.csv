@@ -1,0 +1,4 @@
+candidate_id,authors,independent_date,design_idea,expected_benefit,expected_cost,evidence,source_ids,selected
+C1,FALO,A COMPLETER,A COMPLETER par FALO,A COMPLETER,A COMPLETER,05_TEAM_BCAPG/candidates/,A COMPLETER,A COMPLETER
+C2,RAISSA,A COMPLETER,A COMPLETER par RAISSA (ex. placement du cut-set A3),A COMPLETER,A COMPLETER,05_TEAM_BCAPG/candidates/,A COMPLETER,A COMPLETER
+C3,BLANDINE YOUBI Djomo,2026-12-11,"Allocation heterogene des formats virgule fixe par groupe de noeuds (A_design = max(max|z|, 4 sigma)) + 2 bits de garde sur les accumulateurs","Meme SNR_q qu'un format uniforme plus large (51.87 dB a 14 bits vs Fix16_14 uniforme) ; reduction LUT/FF attendue","Plus de formats a gerer ; overflow possible de e/mue/g sur nouvelles donnees (L-02) ; gain DSP probablement nul (DSP48E1 25x18)",05_TEAM_BCAPG/candidates/candidate_C3_BYD.md ; 01_CSV/chapter11_precision.csv,BYD-S1 ; BYD-S2 ; BYD-S3,OUI (representation numerique de A3_FINAL - a confirmer avec S9.7)

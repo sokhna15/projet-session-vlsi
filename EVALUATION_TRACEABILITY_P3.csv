@@ -1,0 +1,44 @@
+rubric_id,report_location,evidence_path,note
+S9.1,Rapport §9.3 - page à compléter,01_CSV/chapter11_covariance.csv; 01_CSV/chapter11_statistics.csv; 02_MATLAB_VALIDATION/chapter11_analysis.m,Personne 3 (S9.7 : synthèse par RAISSA)
+S9.2,Rapport §9.4 - page à compléter,01_CSV/chapter11_wordlength_decision.csv; 01_CSV/chapter11_signal_formats.csv,Personne 3 (S9.7 : synthèse par RAISSA)
+S9.3,Rapport §9.7 - page à compléter,01_CSV/chapter11_precision.csv; 01_CSV/chapter11_signal_ranges.csv; 02_MATLAB_VALIDATION/chapter11_analysis.m,Personne 3 (S9.7 : synthèse par RAISSA)
+S9.4,Rapport §9.7 - page à compléter,01_CSV/chapter11_precision.csv; 01_CSV/chapter11_signal_ranges.csv; 02_MATLAB_VALIDATION/chapter11_analysis.m,Personne 3 (S9.7 : synthèse par RAISSA)
+S9.5,Rapport §9.7 - page à compléter,01_CSV/chapter11_precision.csv; 02_MATLAB_VALIDATION/chapter11_analysis.m,Personne 3 (S9.7 : synthèse par RAISSA)
+S9.6,Rapport §9.8 - page à compléter,01_CSV/chapter11_precision.csv; 02_MATLAB_VALIDATION/chapter11_analysis.m,Personne 3 (S9.7 : synthèse par RAISSA)
+S9.7,Rapport §9.9 - page à compléter,03_TIMING_RESOURCES/Chapter11_P0_*; 03_TIMING_RESOURCES/Chapter11_P1_*; 03_TIMING_RESOURCES/Chapter11_P2_*; 01_CSV/chapter11_precision.csv,Personne 3 (S9.7 : synthèse par RAISSA)
+S9.8,Rapport §9.10 - page à compléter,01_CSV/chapter11_wordlength_decision.csv; 01_CSV/chapter11_signal_formats.csv,Personne 3 (S9.7 : synthèse par RAISSA)
+S12.1,Rapport Structure générale du rapport - page à compléter,REPORT_ONLY,Personne 3 (mise en forme) ; contenu de toute l'équipe
+S12.2,Rapport Figures et tableaux (toutes sections) - page à compléter,REPORT_ONLY,Personne 3 (mise en forme) ; contenu de toute l'équipe
+S12.3,"Rapport Vocabulaire, équations, unités - page à compléter",REPORT_ONLY,Personne 3 (mise en forme) ; contenu de toute l'équipe
+S12.4,Rapport Renvois aux preuves - page à compléter,EVIDENCE_INDEX.md; EVALUATION_TRACEABILITY.csv,Personne 3 (mise en forme) ; contenu de toute l'équipe
+S12.5,Rapport Résumé exécutif - page à compléter,REPORT_ONLY,Personne 3 (mise en forme) ; contenu de toute l'équipe
+S12.6,Rapport §12 + annexe dépôt - page à compléter,README.md; EVIDENCE_INDEX.md; PUBLIC_GITHUB,Personne 3 (mise en forme) ; contenu de toute l'équipe
+S12.7,Rapport Conclusion générale - page à compléter,REPORT_ONLY,Personne 3 (mise en forme) ; contenu de toute l'équipe
+S13.1,Rapport §13.2 fiche de statut - page à compléter,06_PROFESSIONAL_BCAPG/engineering_limitations.csv; REPORT_ONLY,Personne 3
+S13.2,Rapport §13.2 limitations - page à compléter,06_PROFESSIONAL_BCAPG/engineering_limitations.csv; REPORT_ONLY,Personne 3
+S13.3,Rapport §13.3 scénarios - page à compléter,06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv; REPORT_ONLY,Personne 3
+S13.4,Rapport §13.4 gestion des défauts - page à compléter,06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv; REPORT_ONLY,Personne 3
+S13.5,Rapport §13.5 compromis - page à compléter,REPORT_ONLY; 06_PROFESSIONAL_BCAPG/engineering_limitations.csv,Personne 3
+S13.6,Rapport §13.5 politique de diffusion - page à compléter,REPORT_ONLY; 06_PROFESSIONAL_BCAPG/engineering_limitations.csv,Personne 3
+S13.7,Rapport §13.5 déclaration de responsabilité - page à compléter,REPORT_ONLY,Personne 3
+S14.1,Rapport §14.2 licence - page à compléter,LICENSE; REPORT_ONLY,Personne 3
+S14.2,Rapport §14.3 provenance - page à compléter,PROVENANCE.md; 06_PROFESSIONAL_BCAPG/results_provenance.csv,Personne 3
+S14.3,Rapport §14.4 traçabilité des résultats - page à compléter,06_PROFESSIONAL_BCAPG/results_provenance.csv; 06_PROFESSIONAL_BCAPG/design_manifest.csv,Personne 3
+S14.4,Rapport §14.5 résultats défavorables - page à compléter,REPORT_ONLY; 06_PROFESSIONAL_BCAPG/results_provenance.csv; 06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv,Personne 3
+S14.5,Rapport §14.8 scénarios d'intégrité - page à compléter,REPORT_ONLY; 06_PROFESSIONAL_BCAPG/results_provenance.csv,Personne 3
+S14.6,Rapport §14.7 versions - page à compléter,06_PROFESSIONAL_BCAPG/design_manifest.csv; PUBLIC_GITHUB,Personne 3
+S14.7,Rapport §14.6 outils externes - page à compléter,06_PROFESSIONAL_BCAPG/EXTERNAL_TOOL_USE.md; REPORT_ONLY,Personne 3
+S15.1,Rapport §15.3 NRE R1 - page à compléter,07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx (NRE_R1); 07_ECONOMICS_RESEARCH/NRE_R1.csv,Personne 3
+S15.2,Rapport §15.3 NRE R2 - page à compléter,"07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx (NRE_R2, Revision_Comparison); 07_ECONOMICS_RESEARCH/NRE_R2.csv; 07_ECONOMICS_RESEARCH/NRE_change_log.csv",Personne 3
+S15.3,Rapport §15.3 cycle de vie - page à compléter,07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx; 07_ECONOMICS_RESEARCH/economic_analysis.csv; 07_ECONOMICS_RESEARCH/economic_assumptions.csv,Personne 3
+S15.4,Rapport §15.4 bénéfices - page à compléter,07_ECONOMICS_RESEARCH/economic_analysis.csv; REPORT_ONLY,Personne 3
+S15.5,Rapport §15.5 break-even - page à compléter,07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx (Economic_Analysis); 07_ECONOMICS_RESEARCH/economic_analysis.csv,Personne 3
+S15.6,"Rapport §15.6-15.7 réutilisation, redesign, sensibilité - page à compléter",07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx (Economic_Analysis); 07_ECONOMICS_RESEARCH/economic_analysis.csv,Personne 3
+S15.7,Rapport §15.8 conclusion - page à compléter,07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx; 07_ECONOMICS_RESEARCH/economic_analysis.csv; REPORT_ONLY,Personne 3
+S11.2,Rapport §11 - page à compléter,05_TEAM_BCAPG/team_design_candidates.csv; 05_TEAM_BCAPG/candidates/candidate_C3_BYD.md,Lignes de la Personne 3 seulement (à fusionner avec celles de FALO et RAISSA)
+S11.3,Rapport §11 - page à compléter,05_TEAM_BCAPG/team_cross_checks.csv; 05_TEAM_BCAPG/cross_check_P3_results.csv,Lignes de la Personne 3 seulement (à fusionner avec celles de FALO et RAISSA)
+S11.4,Rapport §11 - page à compléter,05_TEAM_BCAPG/team_cross_checks.csv (CC-03); 05_TEAM_BCAPG/cross_check_P3_results.csv,Lignes de la Personne 3 seulement (à fusionner avec celles de FALO et RAISSA)
+S11.8,Rapport §11 - page à compléter,05_TEAM_BCAPG/shared_understanding_BYD.md,Lignes de la Personne 3 seulement (à fusionner avec celles de FALO et RAISSA)
+S16.1,Rapport §16 - page à compléter,07_ECONOMICS_RESEARCH/autonomous_research_log.csv; 07_ECONOMICS_RESEARCH/research_BYD.pdf,Lignes de la Personne 3 seulement (à fusionner avec celles de FALO et RAISSA)
+S16.3,Rapport §16 - page à compléter,07_ECONOMICS_RESEARCH/source_assessment.csv; 07_ECONOMICS_RESEARCH/research_BYD.pdf,Lignes de la Personne 3 seulement (à fusionner avec celles de FALO et RAISSA)
+S16.6,Rapport §16 - page à compléter,07_ECONOMICS_RESEARCH/research_to_decision.csv; 05_TEAM_BCAPG/team_design_candidates.csv; 07_ECONOMICS_RESEARCH/research_BYD.pdf,Lignes de la Personne 3 seulement (à fusionner avec celles de FALO et RAISSA)

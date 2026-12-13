@@ -1,0 +1,4 @@
+member,source_ids,decision_or_interpretation,effect,evidence,candidate_id,report_section
+BLANDINE YOUBI Djomo,BYD-S2 ; BYD-S1,Allocation heterogene des formats plutot qu'un format uniforme,CONFIRMED,01_CSV/chapter11_precision.csv (51.87 dB a 14 bits heterogenes = Fix16_14 uniforme),C3,Section 9.10
+BLANDINE YOUBI Djomo,BYD-S1,ROUND plutot que TRUNC,CONFIRMED,01_CSV/chapter11_precision.csv (+3.6 dB a 14 bits),C3,Section 9.5
+BLANDINE YOUBI Djomo,BYD-S3 ; BYD-S2,Gain materiel attendu de P2 limite aux LUT/FF (pas de gain DSP),REFINED,Prediction a comparer avec 03_TIMING_RESOURCES/Chapter11_P*_utilization.rpt,C3,Section 9.9

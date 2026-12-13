@@ -1,0 +1,21 @@
+wbs_id,task,category,role,hours,rate_usd_per_h,cost_usd,assumption_evidence,owner,revision_comment
+W1.1,Préparation : revue du modèle et spécification de l'IP,BASE,Ingénieur,8,100,800,Spécification issue de l'énoncé §1,FALO,Inchangé
+W1.2,Jeu de données et références MATLAB,BASE,Ingénieur,10,100,1000,Labs A/B : scripts MATLAB réutilisables,BLANDINE YOUBI Djomo,"+4 h : aucun jeu officiel fourni ; générateur créé et d corrigé (DEF-001, generate_project_data.m)"
+W2.1,Packaging IP (Model Composer → IP Catalog),BASE,Ingénieur,6,100,600,Flot Model Composer 2022.2,RAISSA,Inchangé
+W2.2,Interface AXI4-Stream / AXI4-Lite,BASE,Ingénieur,16,100,1600,Estimation : 2 interfaces + registres de contrôle,RAISSA,Inchangé
+W2.3,Intégration IP Integrator (Zynq),BASE,Ingénieur,12,100,1200,Estimation équipe,RAISSA,Inchangé
+W2.4,Horloges et contraintes (XDC),BASE,Ingénieur,6,100,600,Lab B3 : contrainte B3_clock.xdc,RAISSA,Inchangé
+W2.5,Bitstream et fermeture de timing,BASE,Ingénieur,12,100,1200,"Lab B3 : WNS = −11,364 ns sur LMS conventionnel",RAISSA,+4 h : le Lab B3 montre que la fermeture de timing demande plusieurs itérations – À CONFIRMER avec le timing A3_FINAL
+W3.1,Logiciel / pilote bare-metal,BASE,Ingénieur,16,100,1600,Estimation équipe,FALO,Inchangé
+W4.1,Validation sur carte,BASE,Technicien,16,60,960,Test sur carte prévu par RAISSA,RAISSA,"Inchangé – À CONFIRMER (modèle de carte et FPGA, L-05)"
+W4.2,Banc de régression automatique,BASE,Ingénieur,10,100,1000,compute_project_metrics.m réutilisable,FALO,Inchangé
+W4.3,Requalification si le FPGA de la carte ≠ xc7k160tfbg676-3,BASE,Ingénieur,6,100,600,engineering_limitations.csv L-05,RAISSA,Nouvelle activité : risque identifié en S13 – À CONFIRMER
+W5.1,"Documentation, provenance et transfert",BASE,Ingénieur,12,100,1200,"README, LICENSE, PROVENANCE.md",BLANDINE YOUBI Djomo,+2 h : limitations et registre des défauts ajoutés (S13/S14)
+W5.2,Gestion technique,BASE,Ingénieur,6,100,600,Estimation équipe,BLANDINE YOUBI Djomo,Inchangé
+O1,"Dérivation RLA (D1 = 5, D2 = 3) et graphe de dépendance",OPT,Ingénieur,12,100,1200,Parhi ch. 10 ; Shanbhag–Parhi 1993,RAISSA,Inchangé
+O2,Modèle A2 et référence MATLAB A2,OPT,Ingénieur,10,100,1000,A2_RLA_reference.m,RAISSA,Inchangé
+O3,Cut-set retiming A3 et équivalence A2–A3,OPT,Ingénieur,12,100,1200,Parhi ch. 4,RAISSA,Inchangé
+O4,"Précision finie Chapitre 11 (P0/P1/P2, TRUNC/ROUND, overflow)",OPT,Ingénieur,12,100,1200,chapter11_analysis.m,BLANDINE YOUBI Djomo,"+4 h : correction DEF-002, étude WRAP/SAT et configuration uniforme ajoutées"
+O5,Synthèses et analyse timing A2/A3/P0–P2,OPT,Ingénieur,10,100,1000,Rapports Vivado,RAISSA,+2 h : 4 synthèses Chapitre 11 au lieu de 3 (P1 TRUNC et ROUND) – À CONFIRMER
+O6,Validation de convergence RLA sur carte,OPT,Technicien,6,60,360,Estimation équipe,RAISSA,Inchangé – À CONFIRMER
+O7,Vérification croisée de la convention RLA,OPT,Ingénieur,3,100,300,DEFECT_REGISTER.csv DEF-003,BLANDINE YOUBI Djomo,Nouvelle activité : incertitude d'intégration détectée (DEF-003)

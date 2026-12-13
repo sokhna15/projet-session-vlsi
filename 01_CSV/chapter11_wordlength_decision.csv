@@ -1,0 +1,11 @@
+signal_group,variance,std,max_abs,delta,design_amplitude,integer_bits,total_bits,fractional_bits,rationale
+x,0.2504262644,0.5004260829,1.798278809,4,2.001704332,2,16,14,Entree bornee par Fix16_14 : plafond 2 bits entiers
+d,0.08194885672,0.2862671073,1.092285156,4,1.145068429,2,16,14,Signal desire borne par Fix16_14 : plafond 2 bits entiers
+p,0.06208348468,0.2491655768,0.8881813668,4,0.9966623073,1,16,15,Produits w_k*x(n-k) : |p| <= |w|*|x|
+acc,0.08116955565,0.2849027126,1.075553764,4,1.13961085,4,18,14,Somme FIR de 5 produits : bits de garde
+y,0.08116955565,0.2849027126,1.075553764,4,1.13961085,2,16,14,Sortie apres quantification de l'accumulateur
+e,0.000737274772,0.02715280413,0.5241847402,4,0.5241847402,1,16,15,Erreur e = d - y : dynamique de d et y combinee
+mue,4.607967325e-05,0.006788201032,0.131046185,4,0.131046185,0,16,16,mu*e avec mu = 0.25 = decalage de 2 bits
+g,1.769594907e-05,0.004206655331,0.1287746325,4,0.1287746325,0,16,16,Termes de gradient mu*e(n)*x(n-k)
+dw,7.472183079e-05,0.008644179012,0.1761147037,4,0.1761147037,2,18,16,Somme des LA gradients retardes (D1) : bits de garde
+w,0.001670583985,0.04087277805,0.5175161521,4,0.5175161521,1,16,15,Poids : variable d'etat de la boucle adaptative

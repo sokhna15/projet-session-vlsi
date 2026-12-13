@@ -1,0 +1,4 @@
+search_id,member,question,database_or_site,keywords,refinement,selection_criterion,results_kept,date
+BYD-Q1,BLANDINE YOUBI Djomo,"Largeur uniforme ou heterogene, ROUND ou TRUNC, et gain materiel reel 16->12 bits pour A3 sur Kintex-7 ?",IEEE Xplore ; Google Scholar,LMS roundoff error analysis fixed point,Analyses en virgule fixe seulement,Revue evaluee + lien direct avec le LMS,BYD-S1,2026-12-13
+BYD-Q1,BLANDINE YOUBI Djomo,idem,IEEE Xplore ; Imperial College Spiral,multiple wordlength FPGA DSP,Travaux FPGA avec mesures d'aire et de frequence,Resultats mesures sur FPGA,BYD-S2,2026-12-13
+BYD-Q1,BLANDINE YOUBI Djomo,idem,docs.amd.com,DSP48E1 slice user guide UG479,Source primaire du fabricant de la cible,Documentation officielle de la famille 7-series,BYD-S3,2026-12-13

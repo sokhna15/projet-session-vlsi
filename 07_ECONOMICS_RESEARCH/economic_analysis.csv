@@ -1,0 +1,27 @@
+metric,value,unit,note
+C_NRE R1 – A3_FINAL (total),16720,$,
+C_NRE R2 – A3_FINAL (total),19220,$,
+C_NRE R2 – baseline A1 (BASE seulement),12960,$,
+C_opt R2 – surcoût NRE de l'optimisation,6260,$,C_opt = C_NRE(A3_FINAL) − C_NRE(A1)
+C_maint A1 (3 ans),4800,$,
+C_maint A3_FINAL (3 ans),7200,$,
+"C_LC,eng A1 = C_NRE + C_maint",17760,$,
+"C_LC,eng A3_FINAL = C_NRE + C_maint",26420,$,
+Surcoût cycle de vie de l'optimisation,8660,$,
+ΔC_unit,35,$,
+Statut du passage M → S,À CONFIRMER,,Économie comptée seulement si OUI (timing et ressources le justifient)
+V_BE = C_opt / ΔC_unit (unités),178.857142857143,units,Volume à partir duquel l'économie matérielle rembourse C_opt
+C_reuse = α · C_NRE (R2),5766,$,
+C_redesign tardif = k_late · C_opt,12520,$,
+Coût espéré évité = p · C_redesign,6260,$,Bénéfice d'aversion du risque ; NON additionné à l'économie matérielle ni à B_reuse (pas de double comptage)
+Bénéfice espéré net = p · C_redesign − C_opt,0,$,
+p seuil = 1 / k_late (l'optimisation se rembourse si p > p seuil),0.5,,Avec k_late = 2 : rentable dès qu'un redesign tardif a plus de 50 % de chances
+Volume 10 : bénéfice net V·ΔC − C_opt,-5910,$,NON
+Volume 100 : bénéfice net V·ΔC − C_opt,-2760,$,NON
+Volume 1000 : bénéfice net V·ΔC − C_opt,28740,$,OUI
+B_reuse N_P = 1,13454,$,
+B_reuse N_P = 3,40362,$,
+B_reuse N_P = 5,67270,$,
+V_BE avec 0.75 × C_opt,134.1,units,
+V_BE avec 1 × C_opt,178.9,units,
+V_BE avec 1.25 × C_opt,223.6,units,

@@ -1,0 +1,13 @@
+parameter,value,unit,source_justification
+R_E – taux ingénieur,100,$/h,Taux pédagogique imposé (énoncé §15.2)
+R_T – taux technicien,60,$/h,Taux pédagogique imposé (énoncé §15.2)
+α – fraction du NRE pour une réutilisation,0.3,-,Hypothèse pédagogique imposée (énoncé §15.6)
+Coût FPGA classe M,120,$/unité,Scénario pédagogique (énoncé §15.5)
+Coût FPGA classe S,85,$/unité,Scénario pédagogique (énoncé §15.5)
+ΔC_unit = M − S,35,$/unité,Formule : économie par unité si passage M → S
+Passage M → S techniquement justifié ?,À CONFIRMER,OUI / NON / À CONFIRMER,À décider avec les ressources et le Fmax de A3_FINAL (RAISSA). Ne compter l'économie que si OUI (§15.5).
+Durée de maintenance,3,ans,Imposé (énoncé §15.3)
+Maintenance A1 (baseline),16,h ing./an,"Hypothèse : correctifs mineurs, régression annuelle"
+Maintenance A3_FINAL,24,h ing./an,"Hypothèse : +50 % vs A1 (RLA D1/D2, retiming, surveillance overflow – L-02, L-03)"
+k_late – facteur de coût d'un redesign tardif,2,× C_opt,"Hypothèse : refaire l'optimisation après intégration double le coût (réintégration, revalidation, régression)"
+p – probabilité d'un redesign tardif sans optimisation,0.5,-,"Hypothèse appuyée par le Lab B3 : LMS conventionnel WNS = −11,364 ns, chemin critique 21,389 ns (échec de timing)"
