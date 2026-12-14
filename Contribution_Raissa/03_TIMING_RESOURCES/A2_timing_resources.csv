@@ -1,0 +1,2 @@
+Architecture,D1,D2,Clock_ns,Critical_Path_ns,WNS_ns,Logic_Delay_ns,Routing_Delay_ns,Logic_Levels,Fmax_MHz,LUT,FF,DSP,BRAM,Timing_Status,Analysis
+A2,5,3,10,12.491,-2.639,9.097,3.394,21,79.1201835588259,1272,780,30,0,FAILED,Post Synthesis

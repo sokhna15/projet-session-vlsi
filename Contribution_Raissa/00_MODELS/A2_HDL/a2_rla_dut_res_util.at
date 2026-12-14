@@ -1,0 +1,806 @@
+# Vivado resource utilization data is represented in anytable format
+# The data will be consumed by Resource Utilization flow in SysGen.
+
+{
+   'Design_Information' => [
+     { 
+        'PART' => 'xc7k160tfbg676-3',
+        'Vivado_Stage' => 'Post Synthesis',
+        'Top_Module' => 'a2_rla_dut',
+        'HDL_Language' => 'vhdl',
+        'Netlist_Crossprobe_File' => 'a2_rla_dut.vhd.at',
+     },
+   ],
+   'Device_Resources' => [
+     { 
+        'BRAMs' => '325',
+        'DSPs' => '600',
+        'Registers' => '202800',
+        'LUTs' => '101400',
+     },
+   ],
+   'Resource_Utilization_Data' => [
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_104',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.add_fir1',
+          'Cell_Name' => 'a2_rla_dut_struct/add_fir1',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 9,
+                    'LUT2' => 33,
+                    'Total_LUTs' => 33,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_135',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.add_fir2',
+          'Cell_Name' => 'a2_rla_dut_struct/add_fir2',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 9,
+                    'LUT2' => 33,
+                    'Total_LUTs' => 33,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_166',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.add_fir3',
+          'Cell_Name' => 'a2_rla_dut_struct/add_fir3',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 9,
+                    'LUT2' => 34,
+                    'Total_LUTs' => 34,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_197',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.add_fir4',
+          'Cell_Name' => 'a2_rla_dut_struct/add_fir4',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 9,
+                    'LUT2' => 35,
+                    'Total_LUTs' => 35,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_333',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.delay_e_d1',
+          'Cell_Name' => 'a2_rla_dut_struct/delay_e_d1',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 36,
+                    'SRLC32E' => 36,
+                    'Total_Registers' => 36,
+                    'Total_LUTs' => 36,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_348',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.delay_x1',
+          'Cell_Name' => 'a2_rla_dut_struct/delay_x1',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_363',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.delay_x2',
+          'Cell_Name' => 'a2_rla_dut_struct/delay_x2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_378',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.delay_x3',
+          'Cell_Name' => 'a2_rla_dut_struct/delay_x3',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_393',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.delay_x4',
+          'Cell_Name' => 'a2_rla_dut_struct/delay_x4',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_408',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.delay_x5',
+          'Cell_Name' => 'a2_rla_dut_struct/delay_x5',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_423',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.delay_x6',
+          'Cell_Name' => 'a2_rla_dut_struct/delay_x6',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_438',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.delay_x7',
+          'Cell_Name' => 'a2_rla_dut_struct/delay_x7',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_453',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.delay_x8',
+          'Cell_Name' => 'a2_rla_dut_struct/delay_x8',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_468',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.delay_x9',
+          'Cell_Name' => 'a2_rla_dut_struct/delay_x9',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_483',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.error_lms',
+          'Cell_Name' => 'a2_rla_dut_struct/error_lms',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 9,
+                    'LUT2' => 36,
+                    'Total_LUTs' => 36,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_514',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad0_d1',
+          'Cell_Name' => 'a2_rla_dut_struct/grad0_d1',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 52,
+                    'Total_Registers' => 52,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_529',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad0_d2',
+          'Cell_Name' => 'a2_rla_dut_struct/grad0_d2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 52,
+                    'Total_Registers' => 52,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_544',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad1_d1',
+          'Cell_Name' => 'a2_rla_dut_struct/grad1_d1',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 52,
+                    'Total_Registers' => 52,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_559',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad1_d2',
+          'Cell_Name' => 'a2_rla_dut_struct/grad1_d2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 52,
+                    'Total_Registers' => 52,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_574',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad2_d1',
+          'Cell_Name' => 'a2_rla_dut_struct/grad2_d1',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 52,
+                    'Total_Registers' => 52,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_589',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad2_d2',
+          'Cell_Name' => 'a2_rla_dut_struct/grad2_d2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 52,
+                    'Total_Registers' => 52,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_604',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad3_d1',
+          'Cell_Name' => 'a2_rla_dut_struct/grad3_d1',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 52,
+                    'Total_Registers' => 52,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_619',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad3_d2',
+          'Cell_Name' => 'a2_rla_dut_struct/grad3_d2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 52,
+                    'Total_Registers' => 52,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_634',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad4_d1',
+          'Cell_Name' => 'a2_rla_dut_struct/grad4_d1',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 52,
+                    'Total_Registers' => 52,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_649',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad4_d2',
+          'Cell_Name' => 'a2_rla_dut_struct/grad4_d2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 52,
+                    'Total_Registers' => 52,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_664',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad_w0',
+          'Cell_Name' => 'a2_rla_dut_struct/grad_w0',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 2,
+                    'Total_DSPs' => 2,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_701',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad_w1',
+          'Cell_Name' => 'a2_rla_dut_struct/grad_w1',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 2,
+                    'Total_DSPs' => 2,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_738',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad_w2',
+          'Cell_Name' => 'a2_rla_dut_struct/grad_w2',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 2,
+                    'Total_DSPs' => 2,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_775',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad_w3',
+          'Cell_Name' => 'a2_rla_dut_struct/grad_w3',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 2,
+                    'Total_DSPs' => 2,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_812',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.grad_w4',
+          'Cell_Name' => 'a2_rla_dut_struct/grad_w4',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 2,
+                    'Total_DSPs' => 2,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_856',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.mult_mu0',
+          'Cell_Name' => 'a2_rla_dut_struct/mult_mu0',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 3,
+                    'Total_DSPs' => 3,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_893',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.mult_mu1',
+          'Cell_Name' => 'a2_rla_dut_struct/mult_mu1',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 3,
+                    'Total_DSPs' => 3,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_930',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.mult_mu2',
+          'Cell_Name' => 'a2_rla_dut_struct/mult_mu2',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 3,
+                    'Total_DSPs' => 3,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_967',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.mult_mu3',
+          'Cell_Name' => 'a2_rla_dut_struct/mult_mu3',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 3,
+                    'Total_DSPs' => 3,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1004',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.mult_mu4',
+          'Cell_Name' => 'a2_rla_dut_struct/mult_mu4',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 3,
+                    'Total_DSPs' => 3,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1041',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.mult_w0',
+          'Cell_Name' => 'a2_rla_dut_struct/mult_w0',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 1,
+                    'Total_DSPs' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1078',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.mult_w1',
+          'Cell_Name' => 'a2_rla_dut_struct/mult_w1',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 1,
+                    'Total_DSPs' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1115',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.mult_w2',
+          'Cell_Name' => 'a2_rla_dut_struct/mult_w2',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 1,
+                    'Total_DSPs' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1152',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.mult_w3',
+          'Cell_Name' => 'a2_rla_dut_struct/mult_w3',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 1,
+                    'Total_DSPs' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1189',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.mult_w4',
+          'Cell_Name' => 'a2_rla_dut_struct/mult_w4',
+          'Primitives' => [ 
+               {
+                    'DSP48E1' => 1,
+                    'Total_DSPs' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1226',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.sum_grad0_1',
+          'Cell_Name' => 'a2_rla_dut_struct/sum_grad0_1',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 14,
+                    'LUT2' => 53,
+                    'Total_LUTs' => 53,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1257',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.sum_grad0_2',
+          'Cell_Name' => 'a2_rla_dut_struct/sum_grad0_2',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 14,
+                    'LUT2' => 54,
+                    'Total_LUTs' => 54,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1288',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.sum_grad1_1',
+          'Cell_Name' => 'a2_rla_dut_struct/sum_grad1_1',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 14,
+                    'LUT2' => 53,
+                    'Total_LUTs' => 53,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1319',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.sum_grad1_2',
+          'Cell_Name' => 'a2_rla_dut_struct/sum_grad1_2',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 14,
+                    'LUT2' => 54,
+                    'Total_LUTs' => 54,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1350',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.sum_grad2_1',
+          'Cell_Name' => 'a2_rla_dut_struct/sum_grad2_1',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 14,
+                    'LUT2' => 53,
+                    'Total_LUTs' => 53,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1381',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.sum_grad2_2',
+          'Cell_Name' => 'a2_rla_dut_struct/sum_grad2_2',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 14,
+                    'LUT2' => 54,
+                    'Total_LUTs' => 54,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1412',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.sum_grad3_1',
+          'Cell_Name' => 'a2_rla_dut_struct/sum_grad3_1',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 14,
+                    'LUT2' => 53,
+                    'Total_LUTs' => 53,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1443',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.sum_grad3_2',
+          'Cell_Name' => 'a2_rla_dut_struct/sum_grad3_2',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 14,
+                    'LUT2' => 54,
+                    'Total_LUTs' => 54,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1474',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.sum_grad4_1',
+          'Cell_Name' => 'a2_rla_dut_struct/sum_grad4_1',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 14,
+                    'LUT2' => 53,
+                    'Total_LUTs' => 53,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1505',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.sum_grad4_2',
+          'Cell_Name' => 'a2_rla_dut_struct/sum_grad4_2',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 14,
+                    'LUT2' => 54,
+                    'Total_LUTs' => 54,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1536',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.update_w0',
+          'Cell_Name' => 'a2_rla_dut_struct/update_w0',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 18,
+                    'LUT2' => 71,
+                    'LUT5' => 18,
+                    'LUT6' => 1,
+                    'Total_LUTs' => 90,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1567',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.update_w1',
+          'Cell_Name' => 'a2_rla_dut_struct/update_w1',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 18,
+                    'LUT2' => 71,
+                    'LUT5' => 18,
+                    'LUT6' => 1,
+                    'Total_LUTs' => 90,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1598',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.update_w2',
+          'Cell_Name' => 'a2_rla_dut_struct/update_w2',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 18,
+                    'LUT2' => 71,
+                    'LUT5' => 18,
+                    'LUT6' => 1,
+                    'Total_LUTs' => 90,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1629',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.update_w3',
+          'Cell_Name' => 'a2_rla_dut_struct/update_w3',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 18,
+                    'LUT2' => 71,
+                    'LUT5' => 18,
+                    'LUT6' => 1,
+                    'Total_LUTs' => 90,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1660',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.update_w4',
+          'Cell_Name' => 'a2_rla_dut_struct/update_w4',
+          'Primitives' => [ 
+               {
+                    'CARRY4' => 18,
+                    'LUT2' => 71,
+                    'LUT5' => 18,
+                    'LUT6' => 1,
+                    'Total_LUTs' => 90,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1691',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.weight0_d2',
+          'Cell_Name' => 'a2_rla_dut_struct/weight0_d2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'SRLC32E' => 16,
+                    'Total_Registers' => 16,
+                    'Total_LUTs' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1706',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.weight1_d2',
+          'Cell_Name' => 'a2_rla_dut_struct/weight1_d2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'SRLC32E' => 16,
+                    'Total_Registers' => 16,
+                    'Total_LUTs' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1721',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.weight2_d2',
+          'Cell_Name' => 'a2_rla_dut_struct/weight2_d2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'SRLC32E' => 16,
+                    'Total_Registers' => 16,
+                    'Total_LUTs' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1736',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.weight3_d2',
+          'Cell_Name' => 'a2_rla_dut_struct/weight3_d2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'SRLC32E' => 16,
+                    'Total_Registers' => 16,
+                    'Total_LUTs' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_1751',
+          'Hier_Name' => 'a2_rla_dut.a2_rla_dut_struct.weight4_d2',
+          'Cell_Name' => 'a2_rla_dut_struct/weight4_d2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'SRLC32E' => 16,
+                    'Total_Registers' => 16,
+                    'Total_LUTs' => 16,
+               },
+          ], 
+     },
+     { 
+          'File_Name' => 'a2_rla_dut.vhd',
+          'Line_Num' => 'Line_000',
+          'Hier_Name' => 'a2_rla_dut',
+          'Cell_Name' => 'a2_rla_dut',
+          'Primitives' => [ 
+               { 
+                    'CARRY4' => 275,
+                    'LUT2' => 1061,
+                    'FDRE' => 780,
+                    'SRLC32E' => 116,
+                    'DSP48E1' => 30,
+                    'LUT5' => 90,
+                    'LUT6' => 5,
+                    'Total_LUTs' => 1272,
+                    'Total_Registers' => 780,
+                    'Total_DSPs' => 30,
+               },
+          ],
+     },
+   ],
+} 

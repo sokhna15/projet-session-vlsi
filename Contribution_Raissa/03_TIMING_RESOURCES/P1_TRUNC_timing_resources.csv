@@ -1,0 +1,2 @@
+Configuration,Word_length,Clock_ns,Critical_Path_ns,WNS_ns,Logic_Delay_ns,Routing_Delay_ns,Logic_Levels,Fmax_MHz,LUT,FF,DSP,BRAM,Timing_Status
+P1_TRUNC,14,10,8.87,1.048,4.899,3.971,17,111.706881143878,795,406,15,0,PASSED

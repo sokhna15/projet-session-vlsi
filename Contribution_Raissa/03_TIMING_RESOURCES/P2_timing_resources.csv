@@ -1,0 +1,2 @@
+Configuration,Word_length,Clock_ns,Critical_Path_ns,WNS_ns,Logic_Delay_ns,Routing_Delay_ns,Logic_Levels,Fmax_MHz,LUT,FF,DSP,BRAM,Timing_Status
+P2,12,10,12.579,-2.661,6.525,6.054,32,78.9827027880894,756,348,15,0,FAILED

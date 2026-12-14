@@ -1,0 +1,13 @@
+.Xil/
+slprj/
+*.cache/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.slxc
+*.asv
+*.autosave
+*.jou
+*.log
+A2_backup_before_DUT.slx
+A2_backup_w0.slx
