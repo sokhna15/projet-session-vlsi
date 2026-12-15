@@ -1,0 +1,5 @@
+architecture,description,latency_cycles,critical_path_ns,wns_ns,fmax_mhz,timing,lut,ff,dsp,bram,Emax_y,MSE_y,Emax_e,Ew_max,MSE_start,MSE_ss,Ge_dB,validation_reference,source_reports
+A0,FIR 5 taps forme directe Fix16_14,2,6.96,2.913,141.1,PASS,138,116,5,0,0,0,N/A,N/A,N/A,N/A,N/A,A0_MATLAB (bit-exact),03_TIMING_RESOURCES/A0_timing_summary.rpt; A0_utilization.rpt
+A1,FIR-LMS conventionnel mu=0.25 Fix16_14,2,17.82,-7.96,55.7,FAIL,544,208,15,0,0,0,0,0,3.168e-2,3.549e-4,19.51,A1_MATLAB (bit-exact),03_TIMING_RESOURCES/A1_timing_summary.rpt; A1_utilization.rpt
+A2,RLA D1=5 D2=3,,,,,,,,,,,,,,,,,,A COMPLETER (Personne 2)
+A3,RLA + cut-set retiming,,,,,,,,,,,,,,,,,,A COMPLETER (Personne 2)

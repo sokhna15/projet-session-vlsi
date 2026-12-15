@@ -1,0 +1,5 @@
+architecture,target_clock_ns,critical_path_ns,wns_ns,estimated_fmax_mhz,startpoint,endpoint,logic_levels,dominant_operator_chain,timing_pass
+A0,10,6.960,2.913,141.1,A0_FIR_DUT/Delay4 (registre entree),A0_FIR_DUT/Delay5 (registre sortie),17 (CARRY4=12 DSP48E1=1 LUT2=4),Mult w0*x(n) DSP48E1 2.470 ns -> AddSub -> AddSub1 -> AddSub2 -> AddSub3 (chaines CARRY4),PASS
+A1,10,17.820,-7.960,55.7,A1_LMS_DUT/Delay4 (registre x(n)),A1_LMS_DUT/W0 (registre de poids),45 (CARRY4=27 DSP48E1=3 LUT2=6 LUT3=1 LUT5=4 LUT6=4),"Mult (w0*x DSP) -> AddSub..AddSub3 + arrondi/sat y -> Err (d-y, sat) -> CMult (x0.25, cablage) -> U0 (mu*e*x, 2 DSP en cascade) -> S0 (w+dw, arrondi/sat) -> W0",FAIL
+A2,,,,,,,,,
+A3,,,,,,,,,

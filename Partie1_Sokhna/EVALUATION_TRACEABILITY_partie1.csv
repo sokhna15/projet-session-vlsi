@@ -1,0 +1,32 @@
+rubric_id,report_location,evidence_path,note
+S2.1,Rapport S2.1 + tableau des outils,README.md ; EVIDENCE_INDEX.md ; 02_MATLAB_VALIDATION/generate_project_data.m,Jeu d'equipe graine 2026 (jeu officiel introuvable)
+S2.2,Rapport S2.2,02_MATLAB_VALIDATION/A0_FIR_reference.m ; 02_MATLAB_VALIDATION/A1_LMS_reference.m ; 02_MATLAB_VALIDATION/A2_RLA_reference.m,A2 et alignement A3 : Personne 2
+S2.3,Rapport S2.3 + tableau des CSV,01_CSV/A0_FIR_signals.csv ; 01_CSV/A1_LMS_signals.csv ; 01_CSV/A1_LMS_weights.csv ; 02_MATLAB_VALIDATION/compute_project_metrics.m,
+S2.4,Rapport S2.4,01_CSV/timing_comparison.csv ; 01_CSV/resource_comparison.csv ; 03_TIMING_RESOURCES/,Registres de frontiere ; WNS du rapport brut
+S2.5,Rapport S2.5 ; S8.1-S8.2,04_CROSS_FLOW/SOURCE_MAP.md ; 01_CSV/cross_flow_comparison.csv,
+S2.6,Rapport S2.6,01_CSV/architecture_summary.csv,Lignes A2/A3 : Personne 2
+S3.1,Rapport S3.1 + tableau des types,00_MODELS/A0_FIR.slx,
+S3.2,Rapport S3.2,02_MATLAB_VALIDATION/A0_FIR_reference.m ; 01_CSV/A0_FIR_signals.csv ; 01_CSV/A0_FIR_coefficients.csv,
+S3.3,Rapport S3.3,01_CSV/A0_FIR_signals.csv,Emax=MAE=MSE=0
+S3.4,Rapport S3.4,01_CSV/resource_comparison.csv,L=2
+S3.5,Rapport S3.5 tableau,03_TIMING_RESOURCES/A0_utilization.rpt ; 01_CSV/resource_comparison.csv,
+S3.6,Rapport S3.6 + tableau obligatoire,03_TIMING_RESOURCES/A0_timing_summary.rpt ; 01_CSV/timing_comparison.csv,
+S3.7,Rapport S3.7 tableau des transformations,REPORT_ONLY,
+S4.1,Rapport S4.1,00_MODELS/A1_LMS.slx,
+S4.2,Rapport S4.2,02_MATLAB_VALIDATION/A1_LMS_reference.m,
+S4.3,Rapport S4.3,01_CSV/A1_LMS_signals.csv ; 01_CSV/A1_LMS_weights.csv,
+S4.4,Rapport S4.4 tableau,01_CSV/A1_LMS_signals.csv ; 01_CSV/A1_LMS_weights.csv,bit-exact
+S4.5,Rapport S4.5 tableau + figures A1_fig1..4,01_CSV/A1_LMS_signals.csv ; 01_CSV/architecture_summary.csv,Ge=19.51 dB
+S4.6,Rapport S4.6 tableau,03_TIMING_RESOURCES/A1_utilization.rpt ; 01_CSV/resource_comparison.csv,
+S4.7,Rapport S4.7 tableau des segments + graphe de boucle,03_TIMING_RESOURCES/A1_timing_summary.rpt ; 01_CSV/timing_comparison.csv,
+S4.8,Rapport S4.8 + S4.9,03_TIMING_RESOURCES/A0_timing_summary.rpt ; 03_TIMING_RESOURCES/A1_timing_summary.rpt,"T_M, T_A, T_loop ; comparaison A0-A1"
+S8.1,Rapport S8.1-S8.2 tableau des reproductions,04_CROSS_FLOW/SOURCE_MAP.md ; 04_CROSS_FLOW/LabA_repro_S0_timing_summary.rpt ; 04_CROSS_FLOW/LabB_repro_N8_timing_summary.rpt,
+S8.2,"Rapport S8.2 (meilleure solution Lab A, reference Lab B)",04_CROSS_FLOW/LabA_HLS_reference_report.pdf ; 04_CROSS_FLOW/LabB_VHDL_reference_report.pdf ; 04_CROSS_FLOW/LabA_repro_S1_fir_LMS_csynth.rpt,
+S8.3,Rapport S8.3 tableau cross-flow,01_CSV/cross_flow_comparison.csv,
+S8.4,Rapport S8.4 tableau de comparabilite,01_CSV/cross_flow_comparison.csv ; 04_CROSS_FLOW/SOURCE_MAP.md,Comparaison (ii) avec A3 a completer
+S8.5,Rapport S8.5,01_CSV/cross_flow_comparison.csv ; 04_CROSS_FLOW/LabA_repro_S1_fir_LMS_csynth.rpt,
+S8.6,Rapport S8.6 tableau,01_CSV/cross_flow_comparison.csv ; 04_CROSS_FLOW/LabA_repro_S0_utilization.rpt ; 04_CROSS_FLOW/LabA_repro_S1_utilization.rpt,
+S8.7,Rapport S8.7 tableau causal,01_CSV/cross_flow_comparison.csv,
+S8.8,Rapport S8.8,REPORT_ONLY,
+S8.9,Rapport S8.9,REPORT_ONLY ; 01_CSV/cross_flow_comparison.csv,
+S8.10,Rapport S8.10,04_CROSS_FLOW/SOURCE_MAP.md,

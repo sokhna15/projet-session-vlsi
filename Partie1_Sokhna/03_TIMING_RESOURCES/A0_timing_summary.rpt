@@ -1,0 +1,1697 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Fri Dec 11 03:48:01 2026
+| Host         : LIVM0001000201 running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -max_paths 10 -file C:/GEI1064_Project/03_TIMING_RESOURCES/A0_timing_summary.rpt
+| Design       : a0_fir_dut
+| Device       : 7k160t-fbg676
+| Speed File   : -3  PRODUCTION 1.12 2017-02-17
+------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (16)
+6. checking no_output_delay (36)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (16)
+-------------------------------
+ There are 16 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (36)
+--------------------------------
+ There are 36 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      2.913        0.000                      0                  100        0.078        0.000                      0                  100        4.650        0.000                       0                   117  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock  Waveform(ns)       Period(ns)      Frequency(MHz)
+-----  ------------       ----------      --------------
+clk    {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk                 2.913        0.000                      0                  100        0.078        0.000                      0                  100        4.650        0.000                       0                   117  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk
+  To Clock:  clk
+
+Setup :            0  Failing Endpoints,  Worst Slack        2.913ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.078ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.650ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             2.913ns  (required time - arrival time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[33].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        6.960ns  (logic 4.685ns (67.312%)  route 2.275ns (32.688%))
+  Logic Levels:           17  (CARRY4=12 DSP48E1=1 LUT2=4)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.608ns = ( 11.608 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.858ns
+    Clock Pessimism Removal (CPR):    0.105ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.760     0.760 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.434     1.194    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.080     1.274 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.584     1.858    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     2.084 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=16, unplaced)        0.434     2.517    a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     4.987 r  a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     5.421    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     5.464 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     5.464    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     5.710 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.carrymux0_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.007     5.717    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_3
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.767 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[4].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.767    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_7
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.817 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[8].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.817    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_11
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.867 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_15
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.917 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.917    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_19
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.071 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     6.538    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[23]
+                         LUT2 (Prop_lut2_I1_O)        0.120     6.658 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     6.658    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.831 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.831    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_23
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.985 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     7.452    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[27]
+                         LUT2 (Prop_lut2_I1_O)        0.120     7.572 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     7.572    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.745 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     7.745    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_27
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.899 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     8.366    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[31]
+                         LUT2 (Prop_lut2_I1_O)        0.120     8.486 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[31].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     8.486    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[31].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     8.659 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     8.659    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_31
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.159     8.818 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[32].carrymux_CARRY4/O[1]
+                         net (fo=1, unplaced)         0.000     8.818    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/d[33]
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[33].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.685    10.685 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.412    11.097    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.169 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.439    11.608    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[33].fde_used.u2/C
+                         clock pessimism              0.105    11.713    
+                         clock uncertainty           -0.035    11.678    
+                         FDRE (Setup_fdre_C_D)        0.053    11.731    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[33].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         11.731    
+                         arrival time                          -8.818    
+  -------------------------------------------------------------------
+                         slack                                  2.913    
+
+Slack (MET) :             2.918ns  (required time - arrival time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[35].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        6.955ns  (logic 4.680ns (67.288%)  route 2.275ns (32.712%))
+  Logic Levels:           17  (CARRY4=12 DSP48E1=1 LUT2=4)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.608ns = ( 11.608 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.858ns
+    Clock Pessimism Removal (CPR):    0.105ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.760     0.760 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.434     1.194    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.080     1.274 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.584     1.858    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     2.084 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=16, unplaced)        0.434     2.517    a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     4.987 r  a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     5.421    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     5.464 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     5.464    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     5.710 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.carrymux0_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.007     5.717    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_3
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.767 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[4].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.767    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_7
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.817 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[8].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.817    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_11
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.867 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_15
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.917 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.917    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_19
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.071 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     6.538    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[23]
+                         LUT2 (Prop_lut2_I1_O)        0.120     6.658 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     6.658    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.831 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.831    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_23
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.985 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     7.452    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[27]
+                         LUT2 (Prop_lut2_I1_O)        0.120     7.572 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     7.572    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.745 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     7.745    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_27
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.899 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     8.366    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[31]
+                         LUT2 (Prop_lut2_I1_O)        0.120     8.486 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[31].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     8.486    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[31].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     8.659 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     8.659    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_31
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     8.813 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[32].carrymux_CARRY4/O[3]
+                         net (fo=1, unplaced)         0.000     8.813    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/d[35]
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[35].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.685    10.685 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.412    11.097    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.169 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.439    11.608    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[35].fde_used.u2/C
+                         clock pessimism              0.105    11.713    
+                         clock uncertainty           -0.035    11.678    
+                         FDRE (Setup_fdre_C_D)        0.053    11.731    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[35].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         11.731    
+                         arrival time                          -8.813    
+  -------------------------------------------------------------------
+                         slack                                  2.918    
+
+Slack (MET) :             2.956ns  (required time - arrival time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[34].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        6.917ns  (logic 4.642ns (67.109%)  route 2.275ns (32.891%))
+  Logic Levels:           17  (CARRY4=12 DSP48E1=1 LUT2=4)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.608ns = ( 11.608 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.858ns
+    Clock Pessimism Removal (CPR):    0.105ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.760     0.760 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.434     1.194    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.080     1.274 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.584     1.858    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     2.084 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=16, unplaced)        0.434     2.517    a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     4.987 r  a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     5.421    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     5.464 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     5.464    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     5.710 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.carrymux0_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.007     5.717    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_3
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.767 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[4].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.767    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_7
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.817 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[8].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.817    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_11
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.867 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_15
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.917 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.917    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_19
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.071 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     6.538    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[23]
+                         LUT2 (Prop_lut2_I1_O)        0.120     6.658 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     6.658    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.831 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.831    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_23
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.985 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     7.452    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[27]
+                         LUT2 (Prop_lut2_I1_O)        0.120     7.572 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     7.572    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.745 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     7.745    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_27
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.899 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     8.366    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[31]
+                         LUT2 (Prop_lut2_I1_O)        0.120     8.486 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[31].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     8.486    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[31].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     8.659 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     8.659    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_31
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116     8.775 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[32].carrymux_CARRY4/O[2]
+                         net (fo=1, unplaced)         0.000     8.775    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/d[34]
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[34].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.685    10.685 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.412    11.097    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.169 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.439    11.608    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[34].fde_used.u2/C
+                         clock pessimism              0.105    11.713    
+                         clock uncertainty           -0.035    11.678    
+                         FDRE (Setup_fdre_C_D)        0.053    11.731    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[34].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         11.731    
+                         arrival time                          -8.775    
+  -------------------------------------------------------------------
+                         slack                                  2.956    
+
+Slack (MET) :             2.963ns  (required time - arrival time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[29].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        6.910ns  (logic 4.635ns (67.075%)  route 2.275ns (32.925%))
+  Logic Levels:           16  (CARRY4=11 DSP48E1=1 LUT2=4)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.608ns = ( 11.608 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.858ns
+    Clock Pessimism Removal (CPR):    0.105ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.760     0.760 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.434     1.194    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.080     1.274 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.584     1.858    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     2.084 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=16, unplaced)        0.434     2.517    a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     4.987 r  a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     5.421    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     5.464 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     5.464    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     5.710 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.carrymux0_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.007     5.717    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_3
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.767 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[4].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.767    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_7
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.817 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[8].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.817    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_11
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.867 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_15
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.021 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     6.488    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[19]
+                         LUT2 (Prop_lut2_I1_O)        0.120     6.608 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     6.608    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.781 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.781    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_19
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.935 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     7.402    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[23]
+                         LUT2 (Prop_lut2_I1_O)        0.120     7.522 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     7.522    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.695 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     7.695    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_23
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.849 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     8.316    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[27]
+                         LUT2 (Prop_lut2_I1_O)        0.120     8.436 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     8.436    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     8.609 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     8.609    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_27
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.159     8.768 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/O[1]
+                         net (fo=1, unplaced)         0.000     8.768    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/d[29]
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[29].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.685    10.685 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.412    11.097    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.169 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.439    11.608    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[29].fde_used.u2/C
+                         clock pessimism              0.105    11.713    
+                         clock uncertainty           -0.035    11.678    
+                         FDRE (Setup_fdre_C_D)        0.053    11.731    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[29].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         11.731    
+                         arrival time                          -8.768    
+  -------------------------------------------------------------------
+                         slack                                  2.963    
+
+Slack (MET) :             2.964ns  (required time - arrival time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[32].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        6.909ns  (logic 4.634ns (67.071%)  route 2.275ns (32.929%))
+  Logic Levels:           17  (CARRY4=12 DSP48E1=1 LUT2=4)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.608ns = ( 11.608 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.858ns
+    Clock Pessimism Removal (CPR):    0.105ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.760     0.760 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.434     1.194    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.080     1.274 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.584     1.858    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     2.084 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=16, unplaced)        0.434     2.517    a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     4.987 r  a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     5.421    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     5.464 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     5.464    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     5.710 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.carrymux0_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.007     5.717    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_3
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.767 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[4].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.767    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_7
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.817 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[8].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.817    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_11
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.867 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_15
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.917 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.917    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_19
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.071 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     6.538    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[23]
+                         LUT2 (Prop_lut2_I1_O)        0.120     6.658 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     6.658    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.831 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.831    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_23
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.985 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     7.452    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[27]
+                         LUT2 (Prop_lut2_I1_O)        0.120     7.572 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     7.572    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.745 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     7.745    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_27
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.899 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     8.366    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[31]
+                         LUT2 (Prop_lut2_I1_O)        0.120     8.486 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[31].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     8.486    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[31].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     8.659 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     8.659    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_31
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     8.767 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[32].carrymux_CARRY4/O[0]
+                         net (fo=1, unplaced)         0.000     8.767    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/d[32]
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[32].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.685    10.685 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.412    11.097    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.169 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.439    11.608    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[32].fde_used.u2/C
+                         clock pessimism              0.105    11.713    
+                         clock uncertainty           -0.035    11.678    
+                         FDRE (Setup_fdre_C_D)        0.053    11.731    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[32].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         11.731    
+                         arrival time                          -8.767    
+  -------------------------------------------------------------------
+                         slack                                  2.964    
+
+Slack (MET) :             2.968ns  (required time - arrival time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[31].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        6.905ns  (logic 4.630ns (67.051%)  route 2.275ns (32.949%))
+  Logic Levels:           16  (CARRY4=11 DSP48E1=1 LUT2=4)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.608ns = ( 11.608 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.858ns
+    Clock Pessimism Removal (CPR):    0.105ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.760     0.760 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.434     1.194    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.080     1.274 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.584     1.858    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     2.084 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=16, unplaced)        0.434     2.517    a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     4.987 r  a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     5.421    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     5.464 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     5.464    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     5.710 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.carrymux0_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.007     5.717    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_3
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.767 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[4].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.767    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_7
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.817 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[8].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.817    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_11
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.867 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_15
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.021 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     6.488    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[19]
+                         LUT2 (Prop_lut2_I1_O)        0.120     6.608 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     6.608    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.781 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.781    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_19
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.935 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     7.402    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[23]
+                         LUT2 (Prop_lut2_I1_O)        0.120     7.522 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     7.522    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.695 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     7.695    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_23
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.849 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     8.316    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[27]
+                         LUT2 (Prop_lut2_I1_O)        0.120     8.436 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     8.436    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     8.609 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     8.609    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_27
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     8.763 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/O[3]
+                         net (fo=1, unplaced)         0.000     8.763    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/d[31]
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[31].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.685    10.685 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.412    11.097    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.169 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.439    11.608    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[31].fde_used.u2/C
+                         clock pessimism              0.105    11.713    
+                         clock uncertainty           -0.035    11.678    
+                         FDRE (Setup_fdre_C_D)        0.053    11.731    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[31].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         11.731    
+                         arrival time                          -8.763    
+  -------------------------------------------------------------------
+                         slack                                  2.968    
+
+Slack (MET) :             3.006ns  (required time - arrival time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[30].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        6.867ns  (logic 4.592ns (66.869%)  route 2.275ns (33.131%))
+  Logic Levels:           16  (CARRY4=11 DSP48E1=1 LUT2=4)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.608ns = ( 11.608 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.858ns
+    Clock Pessimism Removal (CPR):    0.105ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.760     0.760 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.434     1.194    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.080     1.274 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.584     1.858    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     2.084 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=16, unplaced)        0.434     2.517    a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     4.987 r  a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     5.421    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     5.464 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     5.464    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     5.710 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.carrymux0_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.007     5.717    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_3
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.767 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[4].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.767    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_7
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.817 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[8].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.817    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_11
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.867 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_15
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.021 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     6.488    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[19]
+                         LUT2 (Prop_lut2_I1_O)        0.120     6.608 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     6.608    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.781 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.781    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_19
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.935 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     7.402    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[23]
+                         LUT2 (Prop_lut2_I1_O)        0.120     7.522 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     7.522    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.695 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     7.695    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_23
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.849 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     8.316    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[27]
+                         LUT2 (Prop_lut2_I1_O)        0.120     8.436 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     8.436    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     8.609 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     8.609    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_27
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116     8.725 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/O[2]
+                         net (fo=1, unplaced)         0.000     8.725    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/d[30]
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[30].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.685    10.685 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.412    11.097    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.169 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.439    11.608    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[30].fde_used.u2/C
+                         clock pessimism              0.105    11.713    
+                         clock uncertainty           -0.035    11.678    
+                         FDRE (Setup_fdre_C_D)        0.053    11.731    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[30].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         11.731    
+                         arrival time                          -8.725    
+  -------------------------------------------------------------------
+                         slack                                  3.006    
+
+Slack (MET) :             3.013ns  (required time - arrival time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[25].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        6.860ns  (logic 4.585ns (66.835%)  route 2.275ns (33.165%))
+  Logic Levels:           15  (CARRY4=10 DSP48E1=1 LUT2=4)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.608ns = ( 11.608 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.858ns
+    Clock Pessimism Removal (CPR):    0.105ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.760     0.760 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.434     1.194    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.080     1.274 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.584     1.858    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     2.084 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=16, unplaced)        0.434     2.517    a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     4.987 r  a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     5.421    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     5.464 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     5.464    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     5.710 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.carrymux0_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.007     5.717    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_3
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.767 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[4].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.767    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_7
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.817 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[8].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.817    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_11
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     5.971 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     6.438    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[15]
+                         LUT2 (Prop_lut2_I1_O)        0.120     6.558 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[15].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     6.558    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[15].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.731 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.731    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_15
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.885 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     7.352    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[19]
+                         LUT2 (Prop_lut2_I1_O)        0.120     7.472 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     7.472    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.645 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     7.645    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_19
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.799 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     8.266    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[23]
+                         LUT2 (Prop_lut2_I1_O)        0.120     8.386 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     8.386    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     8.559 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     8.559    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_23
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.159     8.718 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/O[1]
+                         net (fo=1, unplaced)         0.000     8.718    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/d[25]
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[25].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.685    10.685 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.412    11.097    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.169 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.439    11.608    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[25].fde_used.u2/C
+                         clock pessimism              0.105    11.713    
+                         clock uncertainty           -0.035    11.678    
+                         FDRE (Setup_fdre_C_D)        0.053    11.731    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[25].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         11.731    
+                         arrival time                          -8.718    
+  -------------------------------------------------------------------
+                         slack                                  3.013    
+
+Slack (MET) :             3.014ns  (required time - arrival time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[28].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        6.859ns  (logic 4.584ns (66.831%)  route 2.275ns (33.169%))
+  Logic Levels:           16  (CARRY4=11 DSP48E1=1 LUT2=4)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.608ns = ( 11.608 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.858ns
+    Clock Pessimism Removal (CPR):    0.105ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.760     0.760 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.434     1.194    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.080     1.274 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.584     1.858    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     2.084 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=16, unplaced)        0.434     2.517    a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     4.987 r  a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     5.421    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     5.464 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     5.464    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     5.710 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.carrymux0_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.007     5.717    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_3
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.767 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[4].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.767    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_7
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.817 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[8].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.817    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_11
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.867 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.867    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_15
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.021 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     6.488    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[19]
+                         LUT2 (Prop_lut2_I1_O)        0.120     6.608 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     6.608    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.781 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.781    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_19
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.935 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     7.402    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[23]
+                         LUT2 (Prop_lut2_I1_O)        0.120     7.522 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     7.522    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.695 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     7.695    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_23
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.849 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     8.316    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[27]
+                         LUT2 (Prop_lut2_I1_O)        0.120     8.436 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     8.436    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[27].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     8.609 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     8.609    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_27
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     8.717 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[28].carrymux_CARRY4/O[0]
+                         net (fo=1, unplaced)         0.000     8.717    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/d[28]
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[28].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.685    10.685 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.412    11.097    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.169 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.439    11.608    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[28].fde_used.u2/C
+                         clock pessimism              0.105    11.713    
+                         clock uncertainty           -0.035    11.678    
+                         FDRE (Setup_fdre_C_D)        0.053    11.731    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[28].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         11.731    
+                         arrival time                          -8.717    
+  -------------------------------------------------------------------
+                         slack                                  3.014    
+
+Slack (MET) :             3.018ns  (required time - arrival time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[27].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        6.855ns  (logic 4.580ns (66.811%)  route 2.275ns (33.189%))
+  Logic Levels:           15  (CARRY4=10 DSP48E1=1 LUT2=4)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.608ns = ( 11.608 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.858ns
+    Clock Pessimism Removal (CPR):    0.105ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.760     0.760 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.434     1.194    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.080     1.274 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.584     1.858    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     2.084 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=16, unplaced)        0.434     2.517    a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     4.987 r  a0_fir_dut_struct/mult/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     5.421    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     5.464 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     5.464    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[1].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     5.710 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.carrymux0_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.007     5.717    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_3
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.767 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[4].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.767    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_7
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     5.817 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[8].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.817    a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_11
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     5.971 r  a0_fir_dut_struct/addsub/comp0.core_instance0/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     6.438    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[15]
+                         LUT2 (Prop_lut2_I1_O)        0.120     6.558 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[15].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     6.558    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[15].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.731 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[12].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.731    a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_15
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.885 r  a0_fir_dut_struct/addsub1/comp1.core_instance1/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     7.352    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[19]
+                         LUT2 (Prop_lut2_I1_O)        0.120     7.472 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     7.472    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[19].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.645 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[16].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     7.645    a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_19
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.799 r  a0_fir_dut_struct/addsub2/comp2.core_instance2/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/O[3]
+                         net (fo=2, unplaced)         0.467     8.266    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/A[23]
+                         LUT2 (Prop_lut2_I1_O)        0.120     8.386 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1/O
+                         net (fo=1, unplaced)         0.000     8.386    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[23].carryxor_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     8.559 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[20].carrymux_CARRY4/CO[3]
+                         net (fo=1, unplaced)         0.000     8.559    a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/carry_simple_23
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     8.713 r  a0_fir_dut_struct/addsub3/comp3.core_instance3/U0/xst_addsub/i_baseblox.i_baseblox_addsub/no_pipelining.the_addsub/i_lut6.i_lut6_addsub/i_simple_model.i_gt_1.carrychaingen[24].carrymux_CARRY4/O[3]
+                         net (fo=1, unplaced)         0.000     8.713    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/d[27]
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[27].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.685    10.685 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.412    11.097    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.169 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.439    11.608    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[27].fde_used.u2/C
+                         clock pessimism              0.105    11.713    
+                         clock uncertainty           -0.035    11.678    
+                         FDRE (Setup_fdre_C_D)        0.053    11.731    a0_fir_dut_struct/delay5/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[27].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         11.731    
+                         arrival time                          -8.713    
+  -------------------------------------------------------------------
+                         slack                                  3.018    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.078ns  (arrival time - required time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.104ns (49.619%)  route 0.106ns (50.381%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.145ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.927ns
+    Source Clock Delay      (SCD):    0.516ns
+    Clock Pessimism Removal (CPR):    0.266ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.123     0.123 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.253     0.376    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.026     0.402 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.114     0.516    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.620 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/Q
+                         net (fo=2, unplaced)         0.106     0.726    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2_0[0]
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.371     0.371 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.266     0.638    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.030     0.668 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.259     0.927    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+                         clock pessimism             -0.266     0.661    
+                         FDRE (Hold_fdre_C_D)        -0.013     0.648    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         -0.648    
+                         arrival time                           0.726    
+  -------------------------------------------------------------------
+                         slack                                  0.078    
+
+Slack (MET) :             0.078ns  (arrival time - required time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.104ns (49.619%)  route 0.106ns (50.381%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.145ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.927ns
+    Source Clock Delay      (SCD):    0.516ns
+    Clock Pessimism Removal (CPR):    0.266ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.123     0.123 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.253     0.376    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.026     0.402 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.114     0.516    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.620 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/Q
+                         net (fo=2, unplaced)         0.106     0.726    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2_0[10]
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.371     0.371 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.266     0.638    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.030     0.668 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.259     0.927    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/C
+                         clock pessimism             -0.266     0.661    
+                         FDRE (Hold_fdre_C_D)        -0.013     0.648    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         -0.648    
+                         arrival time                           0.726    
+  -------------------------------------------------------------------
+                         slack                                  0.078    
+
+Slack (MET) :             0.078ns  (arrival time - required time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.104ns (49.619%)  route 0.106ns (50.381%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.145ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.927ns
+    Source Clock Delay      (SCD):    0.516ns
+    Clock Pessimism Removal (CPR):    0.266ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.123     0.123 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.253     0.376    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.026     0.402 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.114     0.516    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.620 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/Q
+                         net (fo=2, unplaced)         0.106     0.726    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2_0[11]
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.371     0.371 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.266     0.638    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.030     0.668 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.259     0.927    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/C
+                         clock pessimism             -0.266     0.661    
+                         FDRE (Hold_fdre_C_D)        -0.013     0.648    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         -0.648    
+                         arrival time                           0.726    
+  -------------------------------------------------------------------
+                         slack                                  0.078    
+
+Slack (MET) :             0.078ns  (arrival time - required time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.104ns (49.619%)  route 0.106ns (50.381%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.145ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.927ns
+    Source Clock Delay      (SCD):    0.516ns
+    Clock Pessimism Removal (CPR):    0.266ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.123     0.123 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.253     0.376    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.026     0.402 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.114     0.516    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.620 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/Q
+                         net (fo=2, unplaced)         0.106     0.726    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2_0[12]
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.371     0.371 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.266     0.638    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.030     0.668 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.259     0.927    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/C
+                         clock pessimism             -0.266     0.661    
+                         FDRE (Hold_fdre_C_D)        -0.013     0.648    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         -0.648    
+                         arrival time                           0.726    
+  -------------------------------------------------------------------
+                         slack                                  0.078    
+
+Slack (MET) :             0.078ns  (arrival time - required time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.104ns (49.619%)  route 0.106ns (50.381%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.145ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.927ns
+    Source Clock Delay      (SCD):    0.516ns
+    Clock Pessimism Removal (CPR):    0.266ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.123     0.123 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.253     0.376    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.026     0.402 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.114     0.516    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.620 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/Q
+                         net (fo=2, unplaced)         0.106     0.726    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2_0[13]
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.371     0.371 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.266     0.638    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.030     0.668 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.259     0.927    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/C
+                         clock pessimism             -0.266     0.661    
+                         FDRE (Hold_fdre_C_D)        -0.013     0.648    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         -0.648    
+                         arrival time                           0.726    
+  -------------------------------------------------------------------
+                         slack                                  0.078    
+
+Slack (MET) :             0.078ns  (arrival time - required time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[14].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[14].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.104ns (49.619%)  route 0.106ns (50.381%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.145ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.927ns
+    Source Clock Delay      (SCD):    0.516ns
+    Clock Pessimism Removal (CPR):    0.266ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.123     0.123 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.253     0.376    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.026     0.402 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.114     0.516    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[14].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.620 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[14].fde_used.u2/Q
+                         net (fo=2, unplaced)         0.106     0.726    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2_0[14]
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[14].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.371     0.371 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.266     0.638    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.030     0.668 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.259     0.927    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[14].fde_used.u2/C
+                         clock pessimism             -0.266     0.661    
+                         FDRE (Hold_fdre_C_D)        -0.013     0.648    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[14].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         -0.648    
+                         arrival time                           0.726    
+  -------------------------------------------------------------------
+                         slack                                  0.078    
+
+Slack (MET) :             0.078ns  (arrival time - required time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[1].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[1].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.104ns (49.619%)  route 0.106ns (50.381%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.145ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.927ns
+    Source Clock Delay      (SCD):    0.516ns
+    Clock Pessimism Removal (CPR):    0.266ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.123     0.123 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.253     0.376    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.026     0.402 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.114     0.516    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[1].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.620 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[1].fde_used.u2/Q
+                         net (fo=2, unplaced)         0.106     0.726    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2_0[1]
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[1].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.371     0.371 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.266     0.638    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.030     0.668 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.259     0.927    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[1].fde_used.u2/C
+                         clock pessimism             -0.266     0.661    
+                         FDRE (Hold_fdre_C_D)        -0.013     0.648    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[1].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         -0.648    
+                         arrival time                           0.726    
+  -------------------------------------------------------------------
+                         slack                                  0.078    
+
+Slack (MET) :             0.078ns  (arrival time - required time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[2].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[2].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.104ns (49.619%)  route 0.106ns (50.381%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.145ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.927ns
+    Source Clock Delay      (SCD):    0.516ns
+    Clock Pessimism Removal (CPR):    0.266ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.123     0.123 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.253     0.376    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.026     0.402 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.114     0.516    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[2].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.620 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[2].fde_used.u2/Q
+                         net (fo=2, unplaced)         0.106     0.726    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2_0[2]
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[2].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.371     0.371 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.266     0.638    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.030     0.668 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.259     0.927    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[2].fde_used.u2/C
+                         clock pessimism             -0.266     0.661    
+                         FDRE (Hold_fdre_C_D)        -0.013     0.648    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[2].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         -0.648    
+                         arrival time                           0.726    
+  -------------------------------------------------------------------
+                         slack                                  0.078    
+
+Slack (MET) :             0.078ns  (arrival time - required time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[3].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[3].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.104ns (49.619%)  route 0.106ns (50.381%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.145ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.927ns
+    Source Clock Delay      (SCD):    0.516ns
+    Clock Pessimism Removal (CPR):    0.266ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.123     0.123 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.253     0.376    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.026     0.402 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.114     0.516    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[3].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.620 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[3].fde_used.u2/Q
+                         net (fo=2, unplaced)         0.106     0.726    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2_0[3]
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[3].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.371     0.371 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.266     0.638    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.030     0.668 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.259     0.927    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[3].fde_used.u2/C
+                         clock pessimism             -0.266     0.661    
+                         FDRE (Hold_fdre_C_D)        -0.013     0.648    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[3].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         -0.648    
+                         arrival time                           0.726    
+  -------------------------------------------------------------------
+                         slack                                  0.078    
+
+Slack (MET) :             0.078ns  (arrival time - required time)
+  Source:                 a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[4].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[4].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.104ns (49.619%)  route 0.106ns (50.381%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.145ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.927ns
+    Source Clock Delay      (SCD):    0.516ns
+    Clock Pessimism Removal (CPR):    0.266ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.123     0.123 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.253     0.376    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.026     0.402 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.114     0.516    a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[4].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.620 r  a0_fir_dut_struct/delay4/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[4].fde_used.u2/Q
+                         net (fo=2, unplaced)         0.106     0.726    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2_0[4]
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[4].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+                         IBUF (Prop_ibuf_I_O)         0.371     0.371 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.266     0.638    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.030     0.668 r  clk_IBUF_BUFG_inst/O
+                         net (fo=116, unplaced)       0.259     0.927    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk_1
+                         FDRE                                         r  a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[4].fde_used.u2/C
+                         clock pessimism             -0.266     0.661    
+                         FDRE (Hold_fdre_C_D)        -0.013     0.648    a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[4].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         -0.648    
+                         arrival time                           0.726    
+  -------------------------------------------------------------------
+                         slack                                  0.078    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { clk }
+
+Check Type        Corner  Lib Pin  Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location  Pin
+Min Period        n/a     BUFG/I   n/a            1.349         10.000      8.650                clk_IBUF_BUFG_inst/I
+Min Period        n/a     FDRE/C   n/a            0.700         10.000      9.300                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+Min Period        n/a     FDRE/C   n/a            0.700         10.000      9.300                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/C
+Min Period        n/a     FDRE/C   n/a            0.700         10.000      9.300                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/C
+Min Period        n/a     FDRE/C   n/a            0.700         10.000      9.300                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/C
+Min Period        n/a     FDRE/C   n/a            0.700         10.000      9.300                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/C
+Min Period        n/a     FDRE/C   n/a            0.700         10.000      9.300                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[14].fde_used.u2/C
+Min Period        n/a     FDRE/C   n/a            0.700         10.000      9.300                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+Min Period        n/a     FDRE/C   n/a            0.700         10.000      9.300                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[1].fde_used.u2/C
+Min Period        n/a     FDRE/C   n/a            0.700         10.000      9.300                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[2].fde_used.u2/C
+Low Pulse Width   Slow    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+Low Pulse Width   Slow    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/C
+Low Pulse Width   Slow    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/C
+Low Pulse Width   Slow    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/C
+Low Pulse Width   Slow    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/C
+High Pulse Width  Slow    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+High Pulse Width  Fast    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+High Pulse Width  Slow    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/C
+High Pulse Width  Fast    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[10].fde_used.u2/C
+High Pulse Width  Slow    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/C
+High Pulse Width  Fast    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[11].fde_used.u2/C
+High Pulse Width  Slow    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/C
+High Pulse Width  Fast    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[12].fde_used.u2/C
+High Pulse Width  Slow    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/C
+High Pulse Width  Fast    FDRE/C   n/a            0.350         5.000       4.650                a0_fir_dut_struct/delay/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[13].fde_used.u2/C
+
+
+

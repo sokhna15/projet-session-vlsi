@@ -1,0 +1,10 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../tb_repro.cpp in debug mode
+   Compiling ../../../../LMS.cpp in debug mode
+   Generating csim.exe
+=== Reproduction HLS Fix16,14 vs reference MATLAB A1 ===
+Echantillons : 2000   Emax_y = 0.000e+000   MSE_y = 0.000e+000   ecarts non nuls : 0
+RESULTAT : PASS (bit-exact)
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

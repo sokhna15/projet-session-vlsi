@@ -1,0 +1,1145 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Fri Dec 11 08:05:36 2026
+| Host         : LIVM0001000201 running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -max_paths 10 -file C:/GEI1064_Project/04_CROSS_FLOW/LabA_repro_S0_timing_summary.rpt
+| Design       : fir_LMS
+| Device       : 7k160t-fbg676
+| Speed File   : -3  PRODUCTION 1.12 2017-02-17
+-----------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (82)
+6. checking no_output_delay (20)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (82)
+-------------------------------
+ There are 82 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (20)
+--------------------------------
+ There are 20 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      5.142        0.000                      0                  981        0.161        0.000                      0                  981        4.326        0.000                       0                   300  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock   Waveform(ns)       Period(ns)      Frequency(MHz)
+-----   ------------       ----------      --------------
+ap_clk  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+ap_clk              5.142        0.000                      0                  981        0.161        0.000                      0                  981        4.326        0.000                       0                   300  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  ap_clk
+  To Clock:  ap_clk
+
+Setup :            0  Failing Endpoints,  Worst Slack        5.142ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.161ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.326ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             5.142ns  (required time - arrival time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/r_reg_518_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.839ns  (logic 3.650ns (75.435%)  route 1.189ns (24.565%))
+  Logic Levels:           3  (DSP48E1=1 LUT5=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.508     0.508    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/ap_clk
+                         DSP48E1                                      r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP48E1 (Prop_dsp48e1_CLK_PCOUT[47])
+                                                      2.626     3.134 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/PCOUT[47]
+                         net (fo=1, unplaced)         0.050     3.184    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout_n_108
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      0.938     4.122 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/P[1]
+                         net (fo=1, unplaced)         0.434     4.556    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__1[18]
+                         LUT6 (Prop_lut6_I3_O)        0.043     4.599 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/r_reg_518[0]_i_2/O
+                         net (fo=1, unplaced)         0.705     5.304    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/r_reg_518[0]_i_2_n_2
+                         LUT5 (Prop_lut5_I0_O)        0.043     5.347 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/r_reg_518[0]_i_1/O
+                         net (fo=1, unplaced)         0.000     5.347    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7_n_21
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/r_reg_518_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.483    10.483    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/r_reg_518_reg[0]/C
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDRE (Setup_fdre_C_D)        0.041    10.488    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/r_reg_518_reg[0]
+  -------------------------------------------------------------------
+                         required time                         10.488    
+                         arrival time                          -5.347    
+  -------------------------------------------------------------------
+                         slack                                  5.142    
+
+Slack (MET) :             5.887ns  (required time - arrival time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/r_V_reg_493_reg[27]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.048ns  (logic 3.564ns (88.053%)  route 0.484ns (11.947%))
+  Logic Levels:           1  (DSP48E1=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.508     0.508    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/ap_clk
+                         DSP48E1                                      r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP48E1 (Prop_dsp48e1_CLK_PCOUT[47])
+                                                      2.626     3.134 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/PCOUT[47]
+                         net (fo=1, unplaced)         0.050     3.184    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout_n_108
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[10])
+                                                      0.938     4.122 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/P[10]
+                         net (fo=1, unplaced)         0.434     4.556    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/dout__1[27]
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/r_V_reg_493_reg[27]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.483    10.483    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/r_V_reg_493_reg[27]/C
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDRE (Setup_fdre_C_D)       -0.005    10.442    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/r_V_reg_493_reg[27]
+  -------------------------------------------------------------------
+                         required time                         10.442    
+                         arrival time                          -4.556    
+  -------------------------------------------------------------------
+                         slack                                  5.887    
+
+Slack (MET) :             5.887ns  (required time - arrival time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[28]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.048ns  (logic 3.564ns (88.053%)  route 0.484ns (11.947%))
+  Logic Levels:           1  (DSP48E1=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.508     0.508    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/ap_clk
+                         DSP48E1                                      r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP48E1 (Prop_dsp48e1_CLK_PCOUT[47])
+                                                      2.626     3.134 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/PCOUT[47]
+                         net (fo=1, unplaced)         0.050     3.184    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout_n_108
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[11])
+                                                      0.938     4.122 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/P[11]
+                         net (fo=1, unplaced)         0.434     4.556    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/dout__1[28]
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[28]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.483    10.483    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[28]/C
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDRE (Setup_fdre_C_D)       -0.005    10.442    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[28]
+  -------------------------------------------------------------------
+                         required time                         10.442    
+                         arrival time                          -4.556    
+  -------------------------------------------------------------------
+                         slack                                  5.887    
+
+Slack (MET) :             5.887ns  (required time - arrival time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[29]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.048ns  (logic 3.564ns (88.053%)  route 0.484ns (11.947%))
+  Logic Levels:           1  (DSP48E1=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.508     0.508    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/ap_clk
+                         DSP48E1                                      r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP48E1 (Prop_dsp48e1_CLK_PCOUT[47])
+                                                      2.626     3.134 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/PCOUT[47]
+                         net (fo=1, unplaced)         0.050     3.184    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout_n_108
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[12])
+                                                      0.938     4.122 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/P[12]
+                         net (fo=1, unplaced)         0.434     4.556    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/dout__1[29]
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.483    10.483    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[29]/C
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDRE (Setup_fdre_C_D)       -0.005    10.442    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[29]
+  -------------------------------------------------------------------
+                         required time                         10.442    
+                         arrival time                          -4.556    
+  -------------------------------------------------------------------
+                         slack                                  5.887    
+
+Slack (MET) :             5.887ns  (required time - arrival time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[30]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.048ns  (logic 3.564ns (88.053%)  route 0.484ns (11.947%))
+  Logic Levels:           1  (DSP48E1=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.508     0.508    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/ap_clk
+                         DSP48E1                                      r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP48E1 (Prop_dsp48e1_CLK_PCOUT[47])
+                                                      2.626     3.134 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/PCOUT[47]
+                         net (fo=1, unplaced)         0.050     3.184    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout_n_108
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[13])
+                                                      0.938     4.122 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/P[13]
+                         net (fo=1, unplaced)         0.434     4.556    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/dout__1[30]
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[30]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.483    10.483    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[30]/C
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDRE (Setup_fdre_C_D)       -0.005    10.442    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[30]
+  -------------------------------------------------------------------
+                         required time                         10.442    
+                         arrival time                          -4.556    
+  -------------------------------------------------------------------
+                         slack                                  5.887    
+
+Slack (MET) :             5.887ns  (required time - arrival time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[31]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.048ns  (logic 3.564ns (88.053%)  route 0.484ns (11.947%))
+  Logic Levels:           1  (DSP48E1=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.508     0.508    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/ap_clk
+                         DSP48E1                                      r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP48E1 (Prop_dsp48e1_CLK_PCOUT[47])
+                                                      2.626     3.134 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/PCOUT[47]
+                         net (fo=1, unplaced)         0.050     3.184    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout_n_108
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[14])
+                                                      0.938     4.122 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/P[14]
+                         net (fo=1, unplaced)         0.434     4.556    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/dout__1[31]
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.483    10.483    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[31]/C
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDRE (Setup_fdre_C_D)       -0.005    10.442    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[31]
+  -------------------------------------------------------------------
+                         required time                         10.442    
+                         arrival time                          -4.556    
+  -------------------------------------------------------------------
+                         slack                                  5.887    
+
+Slack (MET) :             5.887ns  (required time - arrival time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[32]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.048ns  (logic 3.564ns (88.053%)  route 0.484ns (11.947%))
+  Logic Levels:           1  (DSP48E1=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.508     0.508    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/ap_clk
+                         DSP48E1                                      r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP48E1 (Prop_dsp48e1_CLK_PCOUT[47])
+                                                      2.626     3.134 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/PCOUT[47]
+                         net (fo=1, unplaced)         0.050     3.184    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout_n_108
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[15])
+                                                      0.938     4.122 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/P[15]
+                         net (fo=1, unplaced)         0.434     4.556    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/dout__1[32]
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[32]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.483    10.483    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[32]/C
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDRE (Setup_fdre_C_D)       -0.005    10.442    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[32]
+  -------------------------------------------------------------------
+                         required time                         10.442    
+                         arrival time                          -4.556    
+  -------------------------------------------------------------------
+                         slack                                  5.887    
+
+Slack (MET) :             5.887ns  (required time - arrival time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[33]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.048ns  (logic 3.564ns (88.053%)  route 0.484ns (11.947%))
+  Logic Levels:           1  (DSP48E1=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.508     0.508    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/ap_clk
+                         DSP48E1                                      r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP48E1 (Prop_dsp48e1_CLK_PCOUT[47])
+                                                      2.626     3.134 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/PCOUT[47]
+                         net (fo=1, unplaced)         0.050     3.184    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout_n_108
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[16])
+                                                      0.938     4.122 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/P[16]
+                         net (fo=1, unplaced)         0.434     4.556    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/dout__1[33]
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[33]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.483    10.483    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[33]/C
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDRE (Setup_fdre_C_D)       -0.005    10.442    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[33]
+  -------------------------------------------------------------------
+                         required time                         10.442    
+                         arrival time                          -4.556    
+  -------------------------------------------------------------------
+                         slack                                  5.887    
+
+Slack (MET) :             5.887ns  (required time - arrival time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[34]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.048ns  (logic 3.564ns (88.053%)  route 0.484ns (11.947%))
+  Logic Levels:           1  (DSP48E1=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.508     0.508    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/ap_clk
+                         DSP48E1                                      r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP48E1 (Prop_dsp48e1_CLK_PCOUT[47])
+                                                      2.626     3.134 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/PCOUT[47]
+                         net (fo=1, unplaced)         0.050     3.184    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout_n_108
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[17])
+                                                      0.938     4.122 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/P[17]
+                         net (fo=1, unplaced)         0.434     4.556    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/dout__1[34]
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[34]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.483    10.483    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[34]/C
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDRE (Setup_fdre_C_D)       -0.005    10.442    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[34]
+  -------------------------------------------------------------------
+                         required time                         10.442    
+                         arrival time                          -4.556    
+  -------------------------------------------------------------------
+                         slack                                  5.887    
+
+Slack (MET) :             5.887ns  (required time - arrival time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[35]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.048ns  (logic 3.564ns (88.053%)  route 0.484ns (11.947%))
+  Logic Levels:           1  (DSP48E1=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.508     0.508    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/ap_clk
+                         DSP48E1                                      r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP48E1 (Prop_dsp48e1_CLK_PCOUT[47])
+                                                      2.626     3.134 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/PCOUT[47]
+                         net (fo=1, unplaced)         0.050     3.184    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout_n_108
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[18])
+                                                      0.938     4.122 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/P[18]
+                         net (fo=1, unplaced)         0.434     4.556    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/dout__1[35]
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[35]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.483    10.483    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[35]/C
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDRE (Setup_fdre_C_D)       -0.005    10.442    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/trunc_ln1347_reg_503_reg[35]
+  -------------------------------------------------------------------
+                         required time                         10.442    
+                         arrival time                          -4.556    
+  -------------------------------------------------------------------
+                         slack                                  5.887    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.161ns  (arrival time - required time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA/WADR1
+                            (rising edge-triggered cell RAMD32 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.391ns  (logic 0.104ns (26.596%)  route 0.287ns (73.404%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.296     0.296    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/Q
+                         net (fo=25, unplaced)        0.287     0.687    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/ADDRD1
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA/WADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.312     0.312    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/WCLK
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA/CLK
+                         clock pessimism              0.000     0.312    
+                         RAMD32 (Hold_ramd32_CLK_WADR1)
+                                                      0.214     0.526    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.687    
+  -------------------------------------------------------------------
+                         slack                                  0.161    
+
+Slack (MET) :             0.161ns  (arrival time - required time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA_D1/WADR1
+                            (rising edge-triggered cell RAMD32 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.391ns  (logic 0.104ns (26.596%)  route 0.287ns (73.404%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.296     0.296    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/Q
+                         net (fo=25, unplaced)        0.287     0.687    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/ADDRD1
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA_D1/WADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.312     0.312    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/WCLK
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA_D1/CLK
+                         clock pessimism              0.000     0.312    
+                         RAMD32 (Hold_ramd32_CLK_WADR1)
+                                                      0.214     0.526    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA_D1
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.687    
+  -------------------------------------------------------------------
+                         slack                                  0.161    
+
+Slack (MET) :             0.161ns  (arrival time - required time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB/WADR1
+                            (rising edge-triggered cell RAMD32 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.391ns  (logic 0.104ns (26.596%)  route 0.287ns (73.404%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.296     0.296    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/Q
+                         net (fo=25, unplaced)        0.287     0.687    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/ADDRD1
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB/WADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.312     0.312    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/WCLK
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB/CLK
+                         clock pessimism              0.000     0.312    
+                         RAMD32 (Hold_ramd32_CLK_WADR1)
+                                                      0.214     0.526    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.687    
+  -------------------------------------------------------------------
+                         slack                                  0.161    
+
+Slack (MET) :             0.161ns  (arrival time - required time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB_D1/WADR1
+                            (rising edge-triggered cell RAMD32 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.391ns  (logic 0.104ns (26.596%)  route 0.287ns (73.404%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.296     0.296    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/Q
+                         net (fo=25, unplaced)        0.287     0.687    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/ADDRD1
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB_D1/WADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.312     0.312    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/WCLK
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB_D1/CLK
+                         clock pessimism              0.000     0.312    
+                         RAMD32 (Hold_ramd32_CLK_WADR1)
+                                                      0.214     0.526    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB_D1
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.687    
+  -------------------------------------------------------------------
+                         slack                                  0.161    
+
+Slack (MET) :             0.161ns  (arrival time - required time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC/WADR1
+                            (rising edge-triggered cell RAMD32 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.391ns  (logic 0.104ns (26.596%)  route 0.287ns (73.404%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.296     0.296    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/Q
+                         net (fo=25, unplaced)        0.287     0.687    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/ADDRD1
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC/WADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.312     0.312    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/WCLK
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC/CLK
+                         clock pessimism              0.000     0.312    
+                         RAMD32 (Hold_ramd32_CLK_WADR1)
+                                                      0.214     0.526    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.687    
+  -------------------------------------------------------------------
+                         slack                                  0.161    
+
+Slack (MET) :             0.161ns  (arrival time - required time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC_D1/WADR1
+                            (rising edge-triggered cell RAMD32 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.391ns  (logic 0.104ns (26.596%)  route 0.287ns (73.404%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.296     0.296    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/Q
+                         net (fo=25, unplaced)        0.287     0.687    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/ADDRD1
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC_D1/WADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.312     0.312    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/WCLK
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC_D1/CLK
+                         clock pessimism              0.000     0.312    
+                         RAMD32 (Hold_ramd32_CLK_WADR1)
+                                                      0.214     0.526    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC_D1
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.687    
+  -------------------------------------------------------------------
+                         slack                                  0.161    
+
+Slack (MET) :             0.161ns  (arrival time - required time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMD/ADR1
+                            (rising edge-triggered cell RAMS32 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.391ns  (logic 0.104ns (26.596%)  route 0.287ns (73.404%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.296     0.296    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/Q
+                         net (fo=25, unplaced)        0.287     0.687    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/ADDRD1
+                         RAMS32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMD/ADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.312     0.312    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/WCLK
+                         RAMS32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMD/CLK
+                         clock pessimism              0.000     0.312    
+                         RAMS32 (Hold_rams32_CLK_ADR1)
+                                                      0.214     0.526    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMD
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.687    
+  -------------------------------------------------------------------
+                         slack                                  0.161    
+
+Slack (MET) :             0.161ns  (arrival time - required time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMD_D1/ADR1
+                            (rising edge-triggered cell RAMS32 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.391ns  (logic 0.104ns (26.596%)  route 0.287ns (73.404%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.296     0.296    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/Q
+                         net (fo=25, unplaced)        0.287     0.687    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/ADDRD1
+                         RAMS32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMD_D1/ADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.312     0.312    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/WCLK
+                         RAMS32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMD_D1/CLK
+                         clock pessimism              0.000     0.312    
+                         RAMS32 (Hold_rams32_CLK_ADR1)
+                                                      0.214     0.526    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMD_D1
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.687    
+  -------------------------------------------------------------------
+                         slack                                  0.161    
+
+Slack (MET) :             0.161ns  (arrival time - required time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/RAMA/WADR1
+                            (rising edge-triggered cell RAMD32 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.391ns  (logic 0.104ns (26.596%)  route 0.287ns (73.404%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.296     0.296    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/Q
+                         net (fo=25, unplaced)        0.287     0.687    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/ADDRD1
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/RAMA/WADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.312     0.312    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/WCLK
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/RAMA/CLK
+                         clock pessimism              0.000     0.312    
+                         RAMD32 (Hold_ramd32_CLK_WADR1)
+                                                      0.214     0.526    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/RAMA
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.687    
+  -------------------------------------------------------------------
+                         slack                                  0.161    
+
+Slack (MET) :             0.161ns  (arrival time - required time)
+  Source:                 grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/RAMA_D1/WADR1
+                            (rising edge-triggered cell RAMD32 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.391ns  (logic 0.104ns (26.596%)  route 0.287ns (73.404%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.296     0.296    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/ap_clk
+                         FDRE                                         r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/i_1_cast_reg_477_pp0_iter1_reg_reg[1]/Q
+                         net (fo=25, unplaced)        0.287     0.687    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/ADDRD1
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/RAMA_D1/WADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=299, unset)          0.312     0.312    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/WCLK
+                         RAMD32                                       r  grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/RAMA_D1/CLK
+                         clock pessimism              0.000     0.312    
+                         RAMD32 (Hold_ramd32_CLK_WADR1)
+                                                      0.214     0.526    grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_12_15/RAMA_D1
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.687    
+  -------------------------------------------------------------------
+                         slack                                  0.161    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         ap_clk
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { ap_clk }
+
+Check Type        Corner  Lib Pin      Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location  Pin
+Min Period        n/a     DSP48E1/CLK  n/a            1.348         10.000      8.652                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            1.348         10.000      8.652                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/mul_32s_16s_48_1_1_U7/dout__0/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            1.348         10.000      8.652                grp_fir_LMS_Pipeline_Shift_Accum_Loop_fu_178/mul_mul_16s_16s_32_4_1_U1/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            1.348         10.000      8.652                mul_mul_16s_16s_32_4_1_U13/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            1.348         10.000      8.652                mul_mul_16s_16s_32_4_1_U14/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+Min Period        n/a     FDRE/C       n/a            0.750         10.000      9.250                grp_fir_LMS_Pipeline_Shift_Accum_Loop_fu_178/ap_loop_exit_ready_pp0_iter3_reg_reg/C
+Min Period        n/a     FDRE/C       n/a            0.700         10.000      9.300                Range1_all_ones_reg_664_reg[0]/C
+Min Period        n/a     FDSE/C       n/a            0.700         10.000      9.300                ap_CS_fsm_reg[0]/C
+Min Period        n/a     FDRE/C       n/a            0.700         10.000      9.300                ap_CS_fsm_reg[10]/C
+Min Period        n/a     FDRE/C       n/a            0.700         10.000      9.300                ap_CS_fsm_reg[11]/C
+Low Pulse Width   Slow    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA/CLK
+Low Pulse Width   Fast    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA/CLK
+Low Pulse Width   Slow    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA_D1/CLK
+Low Pulse Width   Fast    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA_D1/CLK
+Low Pulse Width   Slow    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB/CLK
+Low Pulse Width   Fast    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB/CLK
+Low Pulse Width   Slow    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB_D1/CLK
+Low Pulse Width   Fast    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB_D1/CLK
+Low Pulse Width   Slow    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC/CLK
+Low Pulse Width   Fast    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC/CLK
+High Pulse Width  Slow    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA/CLK
+High Pulse Width  Fast    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA/CLK
+High Pulse Width  Slow    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA_D1/CLK
+High Pulse Width  Fast    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMA_D1/CLK
+High Pulse Width  Slow    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB/CLK
+High Pulse Width  Fast    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB/CLK
+High Pulse Width  Slow    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB_D1/CLK
+High Pulse Width  Fast    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMB_D1/CLK
+High Pulse Width  Slow    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC/CLK
+High Pulse Width  Fast    RAMD32/CLK   n/a            0.674         5.000       4.326                grp_fir_LMS_Pipeline_LMS_Loop_fu_189/c_V_U/ram_reg_0_7_0_5/RAMC/CLK
+
+
+
